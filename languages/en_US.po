@@ -1,0 +1,496 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Surya\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-11 11:14+0000\n"
+"PO-Revision-Date: 2024-07-11 11:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: English (United States)\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.10; wp-6.5.5\n"
+"X-Domain: vietis"
+
+#: includes/post-types/blog.php:24 includes/post-types/consulting.php:29
+#: includes/post-types/contact.php:23 includes/post-types/courses.php:25
+#: includes/post-types/courses.php:81
+msgid "Add New"
+msgstr ""
+
+#: includes/post-types/blog.php:23 includes/post-types/blog.php:78
+#: includes/post-types/blog.php:114 includes/post-types/consulting.php:28
+#: includes/post-types/consulting.php:84 includes/post-types/contact.php:22
+#: includes/post-types/contact.php:78 includes/post-types/courses.php:24
+#: includes/post-types/courses.php:80 includes/post-types/courses.php:136
+#: includes/post-types/courses.php:172
+msgid "Add New Item"
+msgstr ""
+
+#: includes/post-types/blog.php:83 includes/post-types/blog.php:119
+#: includes/post-types/consulting.php:89 includes/post-types/contact.php:83
+#: includes/post-types/courses.php:141 includes/post-types/courses.php:177
+msgid "Add or remove items"
+msgstr ""
+
+#: includes/post-types/blog.php:22 includes/post-types/blog.php:74
+#: includes/post-types/blog.php:110 includes/post-types/consulting.php:27
+#: includes/post-types/consulting.php:80 includes/post-types/contact.php:21
+#: includes/post-types/contact.php:74 includes/post-types/courses.php:23
+#: includes/post-types/courses.php:79 includes/post-types/courses.php:132
+#: includes/post-types/courses.php:168
+msgid "All Items"
+msgstr ""
+
+#: src/block.json:1
+msgctxt "block description"
+msgid "Example block scaffolded with Create Block tool."
+msgstr ""
+
+#: src/block.json:1
+msgctxt "block title"
+msgid "transino"
+msgstr ""
+
+#: includes/post-types/blog.php:17 includes/post-types/blog.php:18
+#: includes/post-types/blog.php:44 includes/post-types/blog.php:45
+msgid "Blogs"
+msgstr ""
+
+#. Description of the theme
+msgid "Build a website to introduce meditation"
+msgstr ""
+
+#: includes/post-types/blog.php:84 includes/post-types/blog.php:120
+#: includes/post-types/consulting.php:90 includes/post-types/contact.php:84
+#: includes/post-types/courses.php:142 includes/post-types/courses.php:178
+msgid "Choose from the most used"
+msgstr ""
+
+#: includes/post-types/blog.php:73 includes/post-types/contact.php:73
+#: includes/post-types/courses.php:131
+msgid "Chuyên mục"
+msgstr ""
+
+#: includes/theme_option.php:239
+msgid "Cấu hình giao diện"
+msgstr ""
+
+#: includes/post-types/consulting.php:79
+msgid "Danh mục"
+msgstr ""
+
+#: includes/post-types/contact.php:16 includes/post-types/contact.php:17
+#: includes/post-types/contact.php:44 includes/post-types/contact.php:45
+msgid "Danh sách liên hệ"
+msgstr ""
+
+#: includes/post-types/consulting.php:22 includes/post-types/consulting.php:23
+#: includes/post-types/consulting.php:50 includes/post-types/consulting.php:51
+msgid "Danh sách tư vấn"
+msgstr ""
+
+#: includes/post-types/blog.php:26 includes/post-types/blog.php:79
+#: includes/post-types/blog.php:115 includes/post-types/consulting.php:31
+#: includes/post-types/consulting.php:85 includes/post-types/contact.php:25
+#: includes/post-types/contact.php:79 includes/post-types/courses.php:27
+#: includes/post-types/courses.php:83 includes/post-types/courses.php:137
+#: includes/post-types/courses.php:173
+msgid "Edit Item"
+msgstr ""
+
+#: includes/post-types/consulting.php:215
+msgid "Email"
+msgstr ""
+
+#: includes/post-types/blog.php:33 includes/post-types/consulting.php:38
+#: includes/post-types/contact.php:32 includes/post-types/courses.php:34
+#: includes/post-types/courses.php:90
+msgid "Featured Image"
+msgstr ""
+
+#: includes/post-types/blog.php:41 includes/post-types/consulting.php:46
+#: includes/post-types/contact.php:40 includes/post-types/courses.php:42
+#: includes/post-types/courses.php:98
+msgid "Filter items list"
+msgstr ""
+
+#: includes/register.php:7
+msgid "Footer Help"
+msgstr ""
+
+#: includes/register.php:6
+msgid "Footer Menu"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://vietis.com.vn"
+msgstr ""
+
+#: includes/hooks/page.php:12
+msgid "Hình ảnh"
+msgstr ""
+
+#: includes/hooks/post.php:13
+msgid "Image"
+msgstr ""
+
+#: includes/post-types/blog.php:37 includes/post-types/consulting.php:42
+#: includes/post-types/contact.php:36 includes/post-types/courses.php:38
+#: includes/post-types/courses.php:94
+msgid "Insert into item"
+msgstr ""
+
+#: includes/post-types/blog.php:19 includes/post-types/consulting.php:24
+#: includes/post-types/contact.php:18 includes/post-types/courses.php:20
+#: includes/post-types/courses.php:76
+msgid "Item Archives"
+msgstr ""
+
+#: includes/post-types/blog.php:20 includes/post-types/consulting.php:25
+#: includes/post-types/contact.php:19 includes/post-types/courses.php:21
+#: includes/post-types/courses.php:77
+msgid "Item Attributes"
+msgstr ""
+
+#: includes/post-types/blog.php:39 includes/post-types/blog.php:89
+#: includes/post-types/blog.php:125 includes/post-types/consulting.php:44
+#: includes/post-types/consulting.php:95 includes/post-types/contact.php:38
+#: includes/post-types/contact.php:89 includes/post-types/courses.php:40
+#: includes/post-types/courses.php:96 includes/post-types/courses.php:147
+#: includes/post-types/courses.php:183
+msgid "Items list"
+msgstr ""
+
+#: includes/post-types/blog.php:40 includes/post-types/blog.php:90
+#: includes/post-types/blog.php:126 includes/post-types/consulting.php:45
+#: includes/post-types/consulting.php:96 includes/post-types/contact.php:39
+#: includes/post-types/contact.php:90 includes/post-types/courses.php:41
+#: includes/post-types/courses.php:97 includes/post-types/courses.php:148
+#: includes/post-types/courses.php:184
+msgid "Items list navigation"
+msgstr ""
+
+#: includes/post-types/courses.php:18 includes/post-types/courses.php:19
+#: includes/post-types/courses.php:45 includes/post-types/courses.php:46
+msgid "Khóa học"
+msgstr ""
+
+#: includes/customize.php:28
+msgid "Logo Footer"
+msgstr ""
+
+#: includes/customize.php:14
+msgid "Logo Header"
+msgstr ""
+
+#: includes/register.php:5 includes/hooks/common.php:73
+msgid "Main Menu"
+msgstr ""
+
+#: includes/post-types/blog.php:25 includes/post-types/consulting.php:30
+#: includes/post-types/contact.php:24 includes/post-types/courses.php:26
+#: includes/post-types/courses.php:82
+msgid "New Item"
+msgstr ""
+
+#: includes/post-types/blog.php:77 includes/post-types/blog.php:113
+#: includes/post-types/consulting.php:83 includes/post-types/contact.php:77
+#: includes/post-types/courses.php:135 includes/post-types/courses.php:171
+msgid "New Item Name"
+msgstr ""
+
+#: templates/elements/no-content.php:6
+msgid "No data displayed"
+msgstr ""
+
+#: includes/post-types/blog.php:88 includes/post-types/blog.php:124
+#: includes/post-types/consulting.php:94 includes/post-types/contact.php:88
+#: includes/post-types/courses.php:146 includes/post-types/courses.php:182
+msgid "No items"
+msgstr ""
+
+#: includes/post-types/blog.php:87 includes/post-types/blog.php:123
+#: includes/post-types/consulting.php:93 includes/post-types/contact.php:87
+#: includes/post-types/courses.php:145 includes/post-types/courses.php:181
+msgid "Not Found"
+msgstr ""
+
+#: includes/post-types/blog.php:31 includes/post-types/consulting.php:36
+#: includes/post-types/contact.php:30 includes/post-types/courses.php:32
+#: includes/post-types/courses.php:88
+msgid "Not found"
+msgstr ""
+
+#: includes/post-types/blog.php:32 includes/post-types/consulting.php:37
+#: includes/post-types/contact.php:31 includes/post-types/courses.php:33
+#: includes/post-types/courses.php:89
+msgid "Not found in Trash"
+msgstr ""
+
+#: includes/post-types/blog.php:75 includes/post-types/blog.php:111
+#: includes/post-types/consulting.php:81 includes/post-types/contact.php:75
+#: includes/post-types/courses.php:133 includes/post-types/courses.php:169
+msgid "Parent Item"
+msgstr ""
+
+#: includes/post-types/blog.php:21 includes/post-types/blog.php:76
+#: includes/post-types/blog.php:112 includes/post-types/consulting.php:26
+#: includes/post-types/consulting.php:82 includes/post-types/contact.php:20
+#: includes/post-types/contact.php:76 includes/post-types/courses.php:22
+#: includes/post-types/courses.php:78 includes/post-types/courses.php:134
+#: includes/post-types/courses.php:170
+msgid "Parent Item:"
+msgstr ""
+
+#: includes/post-types/blog.php:85 includes/post-types/blog.php:121
+#: includes/post-types/consulting.php:91 includes/post-types/contact.php:85
+#: includes/post-types/courses.php:143 includes/post-types/courses.php:179
+msgid "Popular Items"
+msgstr ""
+
+#: includes/post-types/blog.php:15
+msgctxt "Post Type General Name"
+msgid "Blogs"
+msgstr ""
+
+#: includes/post-types/contact.php:14
+msgctxt "Post Type General Name"
+msgid "Danh sách liên hệ"
+msgstr ""
+
+#: includes/post-types/consulting.php:20
+msgctxt "Post Type General Name"
+msgid "Danh sách tư vấn"
+msgstr ""
+
+#: includes/post-types/courses.php:16
+msgctxt "Post Type General Name"
+msgid "Khóa học"
+msgstr ""
+
+#: includes/post-types/courses.php:72
+msgctxt "Post Type General Name"
+msgid "Đăng ký khóa học"
+msgstr ""
+
+#: includes/post-types/blog.php:16
+msgctxt "Post Type Singular Name"
+msgid "Blogs"
+msgstr ""
+
+#: includes/post-types/contact.php:15
+msgctxt "Post Type Singular Name"
+msgid "Danh sách liên hệ"
+msgstr ""
+
+#: includes/post-types/consulting.php:21
+msgctxt "Post Type Singular Name"
+msgid "Danh sách tư vấn"
+msgstr ""
+
+#: includes/post-types/courses.php:17
+msgctxt "Post Type Singular Name"
+msgid "Khóa học"
+msgstr ""
+
+#: includes/post-types/courses.php:73
+msgctxt "Post Type Singular Name"
+msgid "Đăng ký khóa học"
+msgstr ""
+
+#: includes/post-types/blog.php:35 includes/post-types/consulting.php:40
+#: includes/post-types/contact.php:34 includes/post-types/courses.php:36
+#: includes/post-types/courses.php:92
+msgid "Remove featured image"
+msgstr ""
+
+#: includes/hooks/common.php:50
+msgid "Sample Widget Area"
+msgstr ""
+
+#: templates/elements/search-form.php:5
+msgid "Search"
+msgstr ""
+
+#: includes/post-types/blog.php:30 includes/post-types/consulting.php:35
+#: includes/post-types/contact.php:29 includes/post-types/courses.php:31
+#: includes/post-types/courses.php:87
+msgid "Search Item"
+msgstr ""
+
+#: includes/post-types/blog.php:86 includes/post-types/blog.php:122
+#: includes/post-types/consulting.php:92 includes/post-types/contact.php:86
+#: includes/post-types/courses.php:144 includes/post-types/courses.php:180
+msgid "Search Items"
+msgstr ""
+
+#: search.php:8
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: includes/post-types/blog.php:82 includes/post-types/blog.php:118
+#: includes/post-types/consulting.php:88 includes/post-types/contact.php:82
+#: includes/post-types/courses.php:140 includes/post-types/courses.php:176
+msgid "Separate items with commas"
+msgstr ""
+
+#: includes/post-types/blog.php:34 includes/post-types/consulting.php:39
+#: includes/post-types/contact.php:33 includes/post-types/courses.php:35
+#: includes/post-types/courses.php:91
+msgid "Set featured image"
+msgstr ""
+
+#: includes/register.php:8
+msgid "Social Menu"
+msgstr ""
+
+#: search.php:23
+msgid "Sorry, nothing matched your search. Please try again."
+msgstr ""
+
+#. Name of the theme
+msgid "Surya"
+msgstr ""
+
+#: includes/post-types/consulting.php:216
+msgid "Số điện thoại"
+msgstr ""
+
+#: includes/api.php:67
+msgid "Số điện thoại không hợp lệ"
+msgstr ""
+
+#: includes/post-types/blog.php:71 includes/post-types/contact.php:71
+#: includes/post-types/courses.php:129
+msgctxt "Taxonomy General Name"
+msgid "Chuyên mục"
+msgstr ""
+
+#: includes/post-types/consulting.php:77
+msgctxt "Taxonomy General Name"
+msgid "Danh mục"
+msgstr ""
+
+#: includes/post-types/blog.php:107 includes/post-types/courses.php:165
+msgctxt "Taxonomy General Name"
+msgid "Thẻ"
+msgstr ""
+
+#: includes/post-types/blog.php:72 includes/post-types/contact.php:72
+#: includes/post-types/courses.php:130
+msgctxt "Taxonomy Singular Name"
+msgid "Chuyên mục"
+msgstr ""
+
+#: includes/post-types/consulting.php:78
+msgctxt "Taxonomy Singular Name"
+msgid "Danh mục"
+msgstr ""
+
+#: includes/post-types/blog.php:108 includes/post-types/courses.php:166
+msgctxt "Taxonomy Singular Name"
+msgid "Thẻ"
+msgstr ""
+
+#: includes/hooks/page.php:13
+msgid "Template"
+msgstr ""
+
+#: includes/hooks/page.php:33
+msgid "Template Default"
+msgstr ""
+
+#. Name of the template
+#: templates/template-full-width.php:1
+msgid "Template Full Width"
+msgstr ""
+
+#. Author of the theme
+msgid "the VIETIS team"
+msgstr ""
+
+#: includes/post-types/consulting.php:114
+msgid "Thông tin tư vấn"
+msgstr ""
+
+#: includes/post-types/blog.php:109 includes/post-types/courses.php:167
+msgid "Thẻ"
+msgstr ""
+
+#: templates/elements/search-form.php:4
+msgid "To search, type and hit enter."
+msgstr ""
+
+#: includes/functions.php:604
+msgid "Trang chủ"
+msgstr ""
+
+#: includes/post-types/consulting.php:217
+msgid "Trạng thái"
+msgstr ""
+
+#: includes/theme_option.php:61
+msgid "Tùy chỉnh"
+msgstr ""
+
+#: includes/post-types/blog.php:27 includes/post-types/blog.php:80
+#: includes/post-types/blog.php:116 includes/post-types/consulting.php:32
+#: includes/post-types/consulting.php:86 includes/post-types/contact.php:26
+#: includes/post-types/contact.php:80 includes/post-types/courses.php:28
+#: includes/post-types/courses.php:84 includes/post-types/courses.php:138
+#: includes/post-types/courses.php:174
+msgid "Update Item"
+msgstr ""
+
+#: includes/post-types/blog.php:38 includes/post-types/consulting.php:43
+#: includes/post-types/contact.php:37 includes/post-types/courses.php:39
+#: includes/post-types/courses.php:95
+msgid "Uploaded to this item"
+msgstr ""
+
+#: includes/post-types/blog.php:36 includes/post-types/consulting.php:41
+#: includes/post-types/contact.php:35 includes/post-types/courses.php:37
+#: includes/post-types/courses.php:93
+msgid "Use as featured image"
+msgstr ""
+
+#: includes/post-types/blog.php:28 includes/post-types/blog.php:81
+#: includes/post-types/blog.php:117 includes/post-types/consulting.php:33
+#: includes/post-types/consulting.php:87 includes/post-types/contact.php:27
+#: includes/post-types/contact.php:81 includes/post-types/courses.php:29
+#: includes/post-types/courses.php:85 includes/post-types/courses.php:139
+#: includes/post-types/courses.php:175
+msgid "View Item"
+msgstr ""
+
+#: includes/post-types/blog.php:29 includes/post-types/consulting.php:34
+#: includes/post-types/contact.php:28 includes/post-types/courses.php:30
+#: includes/post-types/courses.php:86
+msgid "View Items"
+msgstr ""
+
+#: templates/loop/default.php:15
+msgid "View More"
+msgstr ""
+
+#: includes/theme_option.php:291
+msgid "Vui lòng chọn trang"
+msgstr ""
+
+#: footer.php:2
+msgid "Y"
+msgstr ""
+
+#: includes/post-types/courses.php:74 includes/post-types/courses.php:75
+#: includes/post-types/courses.php:102 includes/post-types/courses.php:103
+msgid "Đăng ký khóa học"
+msgstr ""
+
+#: includes/api.php:49
+msgid "Địa chỉ email không hợp lệ"
+msgstr ""

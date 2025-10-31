@@ -1,0 +1,185 @@
+/* .block-solution-labo-banner */
+@import "../../../sass/web/common/_mixin";
+
+.block-solution-labo-banner {
+  padding: 150px 0 60px;
+  overflow: hidden;
+
+  @include responsive(md, max) {
+    padding: 100px 0 100px;
+  }
+
+  .labo-banner {
+    &__background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &__title {
+      font-size: var(--font-size-h0);
+      line-height: var(--line-height-h0);
+      margin-bottom: 1rem;
+      text-align: center;
+      color: white;
+      position: relative;
+      z-index: 1;
+    }
+
+    &__subtitle {
+      font-size: var(--font-size-h3);
+      line-height: var(--line-height-h3);
+      color: white;
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    &-card {
+      position: relative;
+      // padding: 120px 0;
+
+      &__content {
+        position: relative;
+        z-index: 1;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 20px;
+        border-radius: var(--border-radius-l);
+        color: var(--color-text-body);
+        box-shadow: 0px 16px 24px -21px #00000033;
+
+        .description {
+          font-size: var(--font-size-h3);
+          line-height: var(--line-height-h3);
+          color: var(--color-text-body);
+          margin-bottom: 1rem;
+        }
+    
+        .sub-description {
+          font-size: var(--font-size-h4);
+          line-height: var(--line-height-h4);
+          color: var(--color-text-body);
+          white-space: pre-line;
+          font-weight: 400;
+        }
+      }
+
+      &__bubble {
+        position: relative;
+        width: 100%;
+        height: 140px;
+        margin: 20px 0;
+
+        @include responsive(md, max) {
+          transform: scale(0.8);
+          margin: 10px 0;
+        }
+
+        div {
+          position: absolute;
+          border-radius: var(--border-radius-l);
+        }
+
+        div:first-child {
+          top: 0;
+          left: 70px;
+          width: 113px;
+          height: 92px;
+          background: rgba(255, 255, 255, 0.2);
+        }
+
+        div:nth-child(2) {
+          top: 70px;
+          left: 150px;
+          width: 86px;
+          height: 70px;
+          background: rgba(255, 255, 255, 0.4);
+        }
+
+        div:nth-child(3) {
+          top: 20px;
+          left: 215px;
+          width: 49px;
+          height: 40px;
+          background: rgba(255, 255, 255, 0.1);
+        }
+
+        &--bottom {
+          div:first-child {
+            top: 0;
+            bottom: auto;
+            left: 180px;
+            width: 113px;
+            height: 92px;
+            background: rgba(255, 255, 255, 0.2);
+          }
+  
+          div:nth-child(2) {
+            top: 70px;
+            left: 130px;
+            width: 86px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.4);
+          }
+  
+          div:nth-child(3) {
+            top: 15px;
+            left: 110px;
+            width: 49px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+          }
+        }
+      }
+    }
+
+    &__image {
+      position: relative;
+      border-radius: var(--border-radius-l);
+      box-shadow: -1px 16px 24px -12px #0000004D;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: 31px;
+        left: -60px;
+        width: 100%;
+        height: 100%;
+        border: 5px solid rgba(255, 255, 255, 0.5);
+        border-radius: 25px;
+        z-index: 1;
+      }
+
+      img {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: auto;
+        border-radius: var(--border-radius-l);
+      }
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 5px solid rgba(255, 255, 255, 0.5);
+        border-radius: var(--border-radius-l);
+        z-index: 3;
+      }
+    }
+  }
+}
+
+/* End .block-solution-labo-banner */

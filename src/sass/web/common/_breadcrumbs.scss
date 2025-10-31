@@ -1,0 +1,26 @@
+.block-breadcrumb {
+  text-align: center;
+  color: #2E2A1F;
+  .list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    li {
+      padding-right: 7.5px;
+      span {
+        font-size: 13px;
+        vertical-align: middle;
+        padding-right: 7.5px;
+      }
+
+      &:first-child {
+        span {
+          display: none;
+        }
+      }
+    }
+  }
+}

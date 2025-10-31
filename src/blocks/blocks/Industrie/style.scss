@@ -1,0 +1,281 @@
+@import "../../../sass/web/common/mixin";
+
+/* .block-industrie */
+.block-industrie {
+  padding: 70px 0;
+
+  .title {
+    margin-bottom: 20px;
+    .ttl_001 {
+      background: var(--color-text-gradient);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradient_text_animation 3s infinite alternate;
+      -webkit-animation: gradient_text_animation 3s infinite alternate;
+      display: inline-block;
+    }
+  }
+
+  .desc {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .wrapper-item .item {
+    display: flex;
+    position: relative;
+
+    .left {
+      padding: 5px 24px 5px 0;
+      flex: 0 0 auto;
+      width: 100%;
+      max-width: 364px;
+
+      .text {
+        position: relative;
+
+        .txt {
+          margin: 0 0 32px;
+          font-size: 20px;
+          color: var(--color-text-subtitle);
+          max-width: max-content;
+          position: relative;
+          transition: 0.3s all;
+          z-index: 1;
+          cursor: pointer;
+          line-height: 1.9;
+          font-weight: bold;
+          padding-left: 14px;
+
+          &::after {
+            position: absolute;
+            content: "";
+            height: 5px;
+            left: 0;
+            top: 50%;
+            width: 5px;
+            background: #D9D9D9;
+            z-index: -1;
+            transform: translateY(-50%);
+            transition: width 0.25s ease-out;
+          }
+
+          &:hover {
+            padding-left: 55px;
+            color: var(--color-text-title);
+
+            &::after {
+              width: 48px;
+              background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+            }
+          }
+        }
+
+        .txt.active {
+          color: var(--color-text-title);
+          padding-left: 55px;
+
+          &::after {
+            width: 48px;
+            background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+            transition: 0.5s all;
+          }
+        }
+      }
+    }
+
+    .right {
+      flex: 0 0 auto;
+      position: relative;
+      min-height: 30vh;
+      z-index: 1;
+      flex-grow: 1;
+
+      .box {
+        max-width: 651px;
+        position: absolute;
+        top: 0;
+        height: 0;
+        visibility: hidden;
+        opacity: 0;
+        transition: 0.5s all;
+
+        &.show {
+          visibility: visible;
+          opacity: 1;
+          transition: 0.5s all;
+          position: static;
+          height: max-content;
+        }
+
+        .slug {
+          .txt {
+            font-size: 16px;
+            line-height: 2;
+            color: #0c1012;
+            margin: 32px 0;
+
+            &.all {
+              word-break: break-word;
+            }
+          }
+
+          .box-button {
+            position: relative;
+            margin-top: 40px;
+            max-width: max-content;
+          }
+
+          &-list {
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            padding-left: 0;
+
+            li {
+              width: 50%;
+              min-width: 150px;
+              font-weight: 700;
+              font-size: 1.5rem;
+              line-height: 1.2;
+              margin-bottom: 32px;
+              color: var(--color-text-caption);
+              position: relative;
+              display: flex;
+              align-items: center;
+              padding-right: 8px;
+
+              .admin-buttom-delete-item {
+                top: 50%;
+                right: 0;
+                position: relative;
+                margin-left: 12px;
+                transform: translateY(-70%);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @include responsive(lg, max) {
+  }
+
+  @include responsive(md, max) {
+    padding: 50px 0;
+
+    .wrapper-item .item {
+      display: block;
+
+      .left {
+        width: 100%;
+        display: none;
+      }
+
+      .right {
+        width: 100%;
+        min-height: auto;
+
+        .box {
+          max-width: 100%;
+          position: unset;
+          visibility: visible;
+          opacity: 1;
+          margin-left: 2px;
+          height: auto;
+
+          .slug {
+            padding: 0 10px;
+
+            .txt {
+              -webkit-line-clamp: inherit;
+              font-size: 16px !important;
+              -webkit-text-size-adjust: 100%;
+            }
+
+            &-list {
+              li {
+                font-size: 1.2rem;
+              }
+            }
+          }
+        }
+
+        .swiper-wrapper {
+          margin-bottom: 50px;
+        }
+
+        .swiper-pagination {
+          .swiper-pagination-bullet-active {
+            background-color: #0C1012 !important;
+          }
+        }
+      }
+    }
+  }
+
+  &.block-industrie-admin {
+    .wrapper-item .item {
+      .left .text {
+        max-width: max-content;
+
+        &:hover {
+          padding-left: 12px;
+          &::after {
+            width: 5px;
+            background: #D9D9D9;
+          }
+        }
+      }
+      .admin-buttom-delete-item {
+        width: 20px;
+        height: 20px;
+        font-size: 20px;
+        vertical-align: top;
+        text-align: center;
+        transition: color .1s ease-in;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translate(30px, -50%);
+        background: #fff;
+        border-radius: 4px;
+        border-width: 1px;
+      }
+      .admin-buttom-add-item {
+        background: #fff;
+        border-radius: 4px;
+        border-width: 1px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 250px;
+        padding: 10px;
+        width: 100%;
+        border: 1px dashed #ddd;
+      }
+      .right {
+        .admin-buttom-add-item {
+          max-width: 250px;
+          background: #fff;
+          border-radius: 4px;
+          border-width: 1px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          max-width: 70px;
+          padding: 5px;
+          width: 100%;
+          border: 1px dashed #ddd;
+          height: 40px;
+        }
+      }
+    }
+  }
+}
+/* END: .block-industrie */

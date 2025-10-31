@@ -1,0 +1,52 @@
+@use "sass:math";
+
+// Convert px to rem with base 14px
+@function rem($px) {
+  $result: math.div($px, 14px);
+  $rounded: math.div(math.round($result * 1000), 1000);
+  @return #{$rounded}rem;
+}
+
+@mixin responsive($breakpoint, $type: min) {
+  @if type-of($breakpoint) == number { 
+    @if $type == max {
+      @media (max-width: #{$breakpoint}px) { @content; }
+    } @else {
+      @media (min-width: #{$breakpoint}px) { @content; }
+    }
+  } @else {
+    @if $breakpoint == xs {
+      @if $type == max {
+        @media (max-width: 575px) { @content; }
+      } @else {
+        @media (min-width: 0) and (max-width: 575px) { @content; }
+      }
+    } @else if $breakpoint == sm {
+      @if $type == max {
+        @media (max-width: 767px) { @content; }
+      } @else {
+        @media (min-width: 576px) { @content; }
+      }
+    } @else if $breakpoint == md {
+      @if $type == max {
+        @media (max-width: 991px) { @content; }
+      } @else {
+        @media (min-width: 768px) { @content; }
+      }
+    } @else if $breakpoint == lg {
+      @if $type == max {
+        @media (max-width: 1199px) { @content; }
+      } @else {
+        @media (min-width: 992px) { @content; }
+      }
+    } @else if $breakpoint == xl {
+      @if $type == max {
+        @media (max-width: 1399px) { @content; }
+      } @else {
+        @media (min-width: 1200px) { @content; }
+      }
+    } @else if $breakpoint == xxl {
+      @media (min-width: 1400px) { @content; }
+    }
+  }
+}

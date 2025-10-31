@@ -1,0 +1,35 @@
+.block-404 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 792px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+
+  .img-404 {
+    margin-bottom: 40px;
+  }
+
+  .content-404 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    h3 {
+      margin-bottom: 20px;
+    }
+
+    p {
+      text-align: center;
+    }
+
+    .text-404 {
+      font-size: 85px;
+      font-weight: 700;
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+  }
+}

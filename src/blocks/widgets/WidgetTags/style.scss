@@ -1,0 +1,28 @@
+@import "../../../sass/web/common/mixin";
+
+/* .block-widget-tags */
+.block-widget-tags {
+  margin-bottom: 20px;
+  .title {
+    margin-bottom: 10px;
+  }
+
+  .wrapper-item {
+    display: flex;
+    flex-wrap: wrap;
+
+    .item {
+      margin: 0 5px 8px 0;
+    }
+
+    a {
+      display: block;
+      position: relative;
+      padding: 0 10px;
+      background: #3b5a9a;
+      color: #fff;
+      border-radius: var(--border-radius-m);
+    }
+  }
+}
+/* END: .block-widget-tags */

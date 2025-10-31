@@ -1,0 +1,33 @@
+{
+  "name": "surya",
+  "version": "1.0.0",
+  "description": "=== Surya ===",
+  "main": "index.js",
+  "scripts": {
+    "watch": "gulp",
+    "build": "wp-scripts build src/blocks/blocks.js --output-path=assets/build",
+    "format": "wp-scripts format src/blocks",
+    "lint:css": "wp-scripts lint-style 'src/blocks/**/*.scss'",
+    "lint:js": "wp-scripts lint-js src/blocks",
+    "packages-update": "wp-scripts packages-update",
+    "start": "wp-scripts start src/blocks/blocks.js --output-path=assets/build"
+  },
+  "author": "vietis",
+  "license": "ISC",
+  "devDependencies": {
+    "@wordpress/scripts": "^26.11.0",
+    "gulp": "^4.0.2",
+    "gulp-babel": "^8.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-plumber": "^1.2.1",
+    "gulp-rename": "^2.0.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.66.0"
+  },
+  "dependencies": {
+    "array-move": "^4.0.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "react-sortable-hoc": "^2.0.0"
+  }
+}

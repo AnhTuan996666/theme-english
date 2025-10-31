@@ -1,0 +1,212 @@
+@import "../../../sass/web/common/_mixin";
+
+@mixin feature-item {
+  padding: rem(20px) rem(16px);
+  transition: transform 0.3s ease;
+  backdrop-filter: blur(4px);
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    top: -10px;
+    right: -15px;
+    width: 93%;
+    height: 100%;
+    border: 2px dashed var(--background-lighter);
+    border-radius: var(--border-radius-m);
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: var(--border-radius-l);
+    overflow: hidden;
+  }
+
+  .item-controls {
+    position: absolute;
+    z-index: 3 !important;
+    top: 10px;
+    right: 10px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    .btn {
+      border: none;
+      margin-bottom: .5rem;
+      padding: 8px 10px;
+
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .thumbnail {
+    margin-bottom: 20px;
+    margin-bottom: 1rem;
+    width: 100%;
+    padding-top: 59.41%;
+    position: relative;
+    z-index: 2;
+
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .title {
+    font-size: var(--font-size-h4);
+    line-height: var(--line-height-h4);
+    margin-bottom: 1rem;
+    background: var(--color-text-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient_text_animation 3s infinite alternate;
+    -webkit-animation: gradient_text_animation 3s infinite alternate;
+    position: relative;
+    z-index: 2;
+    padding-left: 60px;
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+
+     .icon {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      width: 50px;
+      height: 50px;
+      z-index: 2;
+     }
+  }
+
+  .description {
+    color: var(--color-text-body);
+    font-size: var(--font-size-h6);
+    line-height: var(--line-height-h6);
+    position: relative;
+    z-index: 2;
+  }
+}
+
+.feature-item__dragging {
+  @include feature-item;
+}
+
+.block-solution-private-ai {
+  padding: 50px 0;
+  overflow: hidden;
+  background-color: var(--background-darker);
+
+  @include responsive(lg) {
+    padding: 70px 0;
+  }
+
+  .solution-private-ai {
+    .block-background-video {
+      opacity: 0.8;
+    }
+
+    &__overlay {
+      position: absolute;
+      z-index: 1;
+      opacity: .5;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(0deg, #111C32, #111C32),
+        linear-gradient(0.99deg, rgba(23, 35, 59, 0) 18.82%, rgba(19, 30, 51, 0.367536) 64.26%, #0B1626 78.11%);
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    &__title {
+      font-size: rem(34px);
+      line-height: 1.5;
+      margin-bottom: 1rem;
+      text-align: center;
+      color: white;
+      position: relative;
+      z-index: 1;
+    }
+
+    &__subtitle {
+      font-size: var(--font-size-h4);
+      line-height: var(--line-height-h4);
+      color: white;
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      margin-bottom: 3rem;
+      white-space: pre-line;
+    }
+
+    &__content {
+      position: relative;
+      z-index: 1;
+    }
+
+    &__description {
+      text-align: left;
+      color: white;
+      font-size: var(--font-size-h1);
+      line-height: var(--line-height-h1);
+      margin-bottom: 1rem;
+      background: linear-gradient(58.21deg, #F0F2F4 -0.21%, #EAF0FA 12.26%, #AFBEE6 30.12%, #A2B0E7 44.45%, #C9BFFA 64.35%, #F4F4F5 107.86%),
+        linear-gradient(179.61deg, rgba(255, 255, 255, 0.6) -1.65%, rgba(212, 220, 241, 0) 125.33%);
+
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradient_text_animation 3s infinite alternate;
+      -webkit-animation: gradient_text_animation 3s infinite alternate;
+    }
+
+    &-features {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+
+      &.row {
+        margin-left: -30px;
+        margin-right: -30px;
+
+        .col {
+          padding-left: 30px;
+          padding-right: 30px;
+          margin: 30px 0;
+        }
+      }
+
+      .item {
+        @include feature-item;
+      }
+    }
+  }
+} 

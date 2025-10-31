@@ -1,0 +1,118 @@
+.container {
+  .container {
+    --bs-gutter-x: 0;
+  }
+}
+
+.required {
+  color: #DC3545;
+}
+
+.animation-gradient {
+  background-size: 200% 200%;
+  animation: gradient_text_animation 3s infinite alternate;
+  -webkit-animation: gradient_text_animation 3s infinite alternate;
+}
+
+.text-color-gradient {
+  --background-gradient: linear-gradient(82.27deg, #3A5A98 3.46%, #CA2033 129.25%);
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: var(--background-gradient);
+}
+
+/* .block-category-list */
+.block-category-list {
+  margin: 100px 0;
+  .wrapper-item {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -13px;
+  }
+
+  .item {
+    width: 50%;
+    padding: 0 13px;
+  }
+
+  @media screen and (max-width: 600px) {
+    .wrapper-item {
+      margin: 0;
+    }
+
+    .item {
+      width: 100%;
+      padding: 0;
+    }
+  }
+}
+
+/* END: .block-category-list */
+
+/* js-loading */
+.js-loading {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,.5);
+  z-index: 100000;
+  display: none
+}
+
+.js-loading .wrap {
+  display: inline-block;
+  background: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  color: #464646;
+  font-size: 16px
+}
+
+.js-loading span .icon {
+  margin-right: 0;
+  vertical-align: middle;
+  animation: spin 1.5s linear infinite;
+}
+/* END: js-loading */
+
+/* scroll-to-top */
+.scroll-to-top {
+  position: fixed;
+  bottom: 100px;
+  right: 31px;
+  height: 50px;
+  width: 50px;
+  background-color: transparent;
+  animation: moved linear 2s infinite;
+  cursor: pointer;
+  line-height: 50px;
+  text-align: center;
+  font-size: 24px;
+  border-radius: 50%;
+  opacity: 0.8;
+  display: none;
+  z-index: 100;
+  a,
+  a:hover {
+    display: block;
+    height: 100%;
+    width: 100%;
+    color: #fff;
+  }
+
+  .icon {
+    vertical-align: middle;
+  }
+
+  @media screen and (max-width: 414px) {
+    bottom: 70px;
+    right: 17px;
+  }
+}
+/* END: scroll-to-top */

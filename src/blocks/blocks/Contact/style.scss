@@ -1,0 +1,302 @@
+@import "../../../sass/web/common/mixin";
+/* .block-contact */
+.block-contact {
+  margin: 70px 0;
+
+  .container {
+    position: relative;
+  }
+
+  .arrow {
+    position: absolute;
+    height: 153px;
+    width: 40px;
+    left: 180px;
+    top: -7px;
+    z-index: 2;
+    &::after, &::before {
+      content: "";
+      height: 40px;
+      width: 40px;
+      border-radius: 50%;
+      background-color: #d5d5d5;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(113.18deg, #a0a0a0 54.57%, #ffd5e2 91.19%, #b19094 109.78%);
+    }
+
+    &::after {
+      bottom: 0;
+    }
+
+    hr {
+      position: absolute;
+      border: none;
+      background: linear-gradient(113.18deg, #3A5A98 54.57%, #9A3455 91.19%, #CA2033 109.78%);
+      width: 20px;
+      margin: 0;
+      top: 10px;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 1;
+      z-index: 3;
+      border-radius: 10px;
+    }
+
+    &.arrow-002 {
+      right: 180px;
+      left: inherit;
+      top: -89px;
+    }
+  }
+
+  .wrap {
+    position: relative;
+    overflow: hidden;
+    border-radius: 27px;
+    // background: linear-gradient(113.18deg, #3A5A98 54.57%, #9A3455 91.19%, #CA2033 109.78%);
+    // clip-path: polygon(0% 86px, 100% 0%, 100% 100%, 0% 100%);
+    // border-radius: 27px;
+    // overflow: hidden;
+  }
+
+  .wrapper-item {
+    display: flex;
+    align-items: center;
+    padding: 147px 70px 70px;
+  }
+
+  .background {
+    z-index: 1;
+    background: linear-gradient(113.18deg, #3A5A98 54.57%, #9A3455 91.19%, #CA2033 109.78%);
+    border-radius: 27px;
+    position: absolute;
+    top: 55px;
+    right: 0;
+    bottom: -200px;
+    left: 0;
+    transform: skewY(-5deg);
+  }
+
+  .left, .right {
+    position: relative;
+    z-index: 2;
+  }
+
+  .left {
+    width: 52%;
+    padding-right: 70px;
+    color: #fff;
+    .ttl {
+      margin-bottom: 24px;
+    }
+  }
+
+  .right {
+    width: 48%;
+
+    label {
+      color: #fff;
+      font-weight: normal;
+      a {
+        color: #fff;
+      }
+    }
+
+    .select2-container--bootstrap-5 {
+      flex-grow: inherit;
+      border: var(--bs-border-width) solid var(--bs-border-color) !important;
+      border-right: 0 !important;
+      border-radius: var(--bs-border-radius) 0 0 var(--bs-border-radius) !important;
+    }
+
+    .form-control {
+      &:focus {
+        box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .25);
+      }
+    }
+
+    .button {
+      button {
+        --bs-btn-padding-x: 25px;
+        --bs-btn-padding-y: 1.063rem;
+      }
+    }
+  }
+
+  .wrapper-info {
+    padding-top: 30px;
+    .item-info {
+      margin-bottom: 24px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+      .ttl {
+        color: #d9e6ff;
+        margin-bottom: 10px;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        li {
+          position: relative;
+          padding-left: 33px;
+          margin-top: 5px;
+          &:first-child {
+            margin-top: 0;
+          }
+          .icon {
+            position: absolute;
+            top: 2px;
+            left: 0;
+            color: #d9e6ff;
+          }
+          a {
+            color: #d9e6ff;
+            &.active {
+              color: #fff;
+              pointer-events: none; 
+              cursor: default;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .breadcrumb {
+    transform: rotate(-5deg);
+    position: relative;
+    top: 70px;
+    padding-left: 27px;
+    z-index: 2;
+  }
+
+  .gooogle-map {
+    position: relative;
+    z-index: 2;
+    border-top: 0px solid #fff;
+    border-radius: 0 0 25px 25px;
+    background-color: #fff;
+    overflow: hidden;
+    height: 450px;
+    iframe {
+      vertical-align: middle;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  }
+
+  &.block-contact-map {
+    margin-top: 0;
+  }
+
+  .invalid-feedback {
+    --bs-form-invalid-color: var(--color-text-invalid);
+  }
+
+  .form-control.is-invalid, .was-validated .form-control:invalid,
+  .form-check-input.is-invalid, .was-validated .form-check-input:invalid,
+  .form-control.is-invalid, .was-validated .form-control:invalid {
+    --bs-form-invalid-border-color: var(--color-text-invalid);
+  }
+
+  .form-check-input.is-invalid~.form-check-label, .was-validated .form-check-input:invalid~.form-check-label {
+    --bs-form-invalid-color: var(--color-text-invalid);
+  }
+
+  .form-control.is-valid, .was-validated .form-control:valid,
+  .form-check-input.is-valid:checked, .was-validated .form-check-input:valid:checked,
+  .form-control.is-valid, .was-validated .form-control:valid {
+    --bs-form-valid-border-color: var(--color-text-valid);
+    --bs-form-valid-color: var(--color-text-valid);
+  }
+
+  .form-check-input.is-valid~.form-check-label, .was-validated .form-check-input:valid~.form-check-label {
+    --bs-form-valid-color: var(--color-text-valid);
+  }
+  
+  @include responsive(lg, max) {
+    .arrow {
+      top: -15px;
+      &.arrow-002 {
+        top: -83px;
+      }
+    }
+  }
+
+  @include responsive(md, max) {
+    .arrow {
+      top: -48px;
+      left: 10%;
+      &.arrow-002 {
+        top: -48px;
+        right: 10%;
+      }
+    }
+
+    .wrapper-item {
+      flex-wrap: wrap;
+      .item {
+        width: 100%;
+      }
+    }
+
+    .left {
+      .txt  {
+        margin-bottom: 24px;
+        br {
+          display: none;
+        }
+      }
+    }
+
+    &.block-contact-map {
+      margin-top: 0;
+
+      .background {
+        transform: none;
+      }
+
+      .breadcrumb {
+        transform: none;
+        padding: 0;
+        .block-breadcrumb {
+          padding: 0;
+          width: 100%;
+        }
+      }
+  
+      .wrapper-item {
+        flex-direction: column-reverse;
+        .item {
+          padding: 0;
+        }
+      }
+  
+      .left {
+        margin-top: 24px;
+      }
+    }
+  }
+
+  @include responsive(xs, max) {
+    margin: 50px 0;
+    .wrapper-item {
+      padding: 110px 17px 78px;
+    }
+    .right {
+      .button {
+        button {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+/* END: .block-contact */

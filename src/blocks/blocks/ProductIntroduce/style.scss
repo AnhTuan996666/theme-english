@@ -1,0 +1,140 @@
+@import "../../../sass/web/common/mixin";
+
+/* .block-product-introduce */
+
+.block-product-introduce {
+  padding: 70px 0 91px;
+
+  @include responsive(xs) { 
+    background: none !important;
+  }
+
+  .title {
+    padding-bottom: 48px;
+    .ttl_002 {
+      background: var(--color-text-gradient);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradient_text_animation 3s infinite alternate;
+      -webkit-animation: gradient_text_animation 3s infinite alternate;
+      display: inline-block;
+    }
+  }
+
+  .wrap { 
+
+    &-list {
+      display: flex;
+      justify-content: space-between;
+
+      &:nth-child(1) { 
+        padding-bottom: 251px;
+      }
+
+      &:nth-child(2) { 
+        padding-bottom: 0 !important;
+      }
+
+      &:nth-child(3) { 
+        padding-top: 71px;
+        justify-content: center;
+      }
+
+      .item  { 
+        width: 50%;
+        width: 344px;
+
+        &:last-child { 
+          justify-content: center;
+        }
+
+        .ttl { 
+          color: #2E487A;
+          font-weight: 700;
+          font-size: 16px;
+          line-height: 25.6px;
+          letter-spacing: 0%;
+          text-align: center;
+          text-transform: capitalize;
+          padding: 16px;
+          background: #D3DCEE;
+        }
+
+        .txt { 
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 22.4px;
+          letter-spacing: 0%;
+          text-align: center;
+          padding: 16px;
+          box-shadow: -1px 16px 24px -12px #0000004D;
+          background-color: rgba(242, 246, 249, 0.8);
+        }
+      }
+    }
+  }
+
+  @include responsive(md, max) {
+    .wrap { 
+
+      &-list {
+        .item  {
+
+          .ttl {
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+
+  @include responsive(sm, max) {
+    .wrap { 
+
+      &-list {
+
+        &:nth-child(1) {
+          padding-bottom: 200px;
+        }
+
+        .item  { 
+          width: 300px;
+
+          .ttl { 
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+
+  @include responsive(xs, max) {
+    .wrap { 
+
+      &-list {
+        flex-direction: column;
+        padding-bottom: 0;
+
+        &:nth-child(1) {
+          padding-bottom: 0;
+        }
+
+        &:nth-child(3) {
+          padding-top: 0;
+        }
+
+        .item  { 
+          width: 100%;
+          padding-bottom: 30px;
+
+          .ttl { 
+            margin-bottom: 0 !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* END: .block-product-introduce */

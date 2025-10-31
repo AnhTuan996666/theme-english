@@ -1,0 +1,189 @@
+@import "../../../sass/web/common/mixin";
+
+/* .block-banner-default */
+.block-banner-default {
+  position: relative;
+  padding-top: 73px;
+  height: 50vh;
+  min-height: 450px;
+
+  .page-template-template-contact & {
+    .wrap-bg {
+      transform: skewY(-5deg);
+      position: absolute;
+      top: -200px;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      overflow: hidden;
+    }
+  }
+
+  .block-background-image {
+    opacity: .7;
+    height: 100%;
+  }
+
+  .container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+  }
+
+  .title {
+    background: var(--color-text-gradient);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient_text_animation 3s infinite alternate;
+    -webkit-animation: gradient_text_animation 3s infinite alternate;
+    margin: 0 auto 20px;
+    width: 100%;
+    max-width: 800px;
+  }
+
+  .txt {
+    max-width: 500px;
+    margin: 0 auto 20px;
+  }
+
+  .form {
+    border-radius: 8px;
+    background-color: rgba(255,255,255,.6);
+    padding: 8px 86px 8px 8px;
+    display: inline-block;
+    position: relative;
+    margin-top: 30px;
+
+    .input, input {
+      border: none;
+      outline: none;
+      display: block;
+      width: 600px;
+      height: 39px;
+      background: transparent;
+      padding: 0 8px;
+      color: #000;
+      line-height: 39px;
+      &::placeholder {
+        color: #000;
+      }
+    }
+
+    button {
+      border: none;
+      background: var(--background-gradient);
+      color: #fff;
+      width: 70px;
+      height: 38px;
+      position: absolute;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      top: 8px;
+      right: 8px;
+    }
+  }
+
+  .img {
+    position: absolute;
+    width: 353px;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+  }
+
+  .animation {
+    position: absolute;
+    top: 34%;
+    left: 5%;
+    height: 116px;
+    width: 116px;
+    &::after, &::before {
+      content: "";
+    }
+
+    .circle-fill, &::after, &::before {
+      position: absolute;
+      display: inline-block;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.8);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    &::before {
+      width: 60px;
+      height: 60px;
+      -webkit-animation: pulse 1.5s infinite ease-in-out;
+      animation: pulse 1.5s infinite ease-in-out;
+    }
+
+    &::after {
+      height: 100px;
+      width: 100px;
+      transform: translate(-50%, -50%) scale(0.5);
+      -webkit-animation: pulse 2s infinite ease-in-out;
+      animation: pulse 2s infinite ease-in-out;
+    }
+
+    .circle-fill {
+      height: 35px;
+      width: 35px;
+      background-color: rgba(255,255,255,.8);
+      transform: translate(-50%, -50%) scale(0.5);
+      -webkit-animation: pulse 2.3s infinite ease-in-out;
+      animation: pulse 2.3s infinite ease-in-out;
+    }
+  }
+
+  .breadcrumb {
+    .block-breadcrumb {
+      width: 100%;
+    }
+  }
+
+  @include responsive(lg, max) {
+    height: auto;
+    display: flex;
+    align-items: center;
+    .img {
+      display: none;
+    }
+  }
+
+  @include responsive(md, max) {
+    // overflow: hidden;
+    .page-template-template-contact & {
+      .wrap-bg {
+        transform: none;
+        top: 0;
+      }
+    }
+
+    .form {
+      width: 100%;
+      max-width: 694px;
+      .input,
+      input {
+        width: 100%;
+      }
+    }
+
+    .sub-ttl {
+      --font-size-h1: var(--font-size-h3);
+      --line-height-h1: var(--line-height-h3);
+    }
+  }
+}
+/* END: .block-banner-default */

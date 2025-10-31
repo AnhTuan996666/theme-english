@@ -1,0 +1,39 @@
+@import "../../../sass/web/common/mixin";
+
+/* .block-widget-sharing */
+.block-widget-sharing {
+  margin-bottom: 20px;
+  .title {
+    margin-bottom: 10px;
+  }
+
+  .wrapper-item {
+    display: flex;
+    flex-wrap: wrap;
+
+    .item {
+      margin: 0 5px 8px 0;
+    }
+
+    a {
+      display: flex;
+      position: relative;
+      height: 40px;
+      width: 40px;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      background: #2560ad;
+      color: #fff;
+      border-radius: var(--border-radius-m);
+    }
+
+    .twitter a { background: #1c96e8; }
+    .pinterest a { background: #b7081b; }
+    .linkedin a { background: #016fab; }
+    .reddit a { background: #f74300; }
+    .whatsapp a { background: #24cc63; }
+    .telegram a { background: #27a3e2; }
+  }
+}
+/* END: .block-widget-sharing */

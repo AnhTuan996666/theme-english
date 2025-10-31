@@ -1,0 +1,68 @@
+@import "common/mixin";
+
+/* .page-content-layout-default */
+.page-content-layout-default {
+  padding: 40px 0;
+
+  .sidebar-left,
+  .sidebar-right {
+    .wrap-content {
+      padding: 0;
+      position: sticky;
+      top: 107px;
+    }
+  }
+
+  .main-content {
+    p, h1, h2, h3, h4, h5, h6 {
+      &:empty {
+        margin-bottom: 0;
+        min-height: 20px;
+      }
+    }
+  }
+
+  @include responsive(md, max) {
+    .main-content {
+      order: 0;
+    }
+    
+    .sidebar-left,
+    .sidebar-right {
+      .wrap-content {
+        position: relative;
+        top: inherit;
+      }
+    }
+    
+
+    .sidebar-left {
+      order: 1;
+    }
+    
+    .sidebar-right {
+      order: 2;
+    }
+  }
+
+  @include responsive(xs, max) {
+    padding: 0;
+  }
+}
+/* END: .page-content-layout-default */
+
+/* .block-navigation */
+.block-navigation {
+  margin-top: 40px;
+  .wrapper-item {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @include responsive(md, max) {
+    margin: 40px 0;
+  }
+}
+/* END: .block-navigation */
+
+

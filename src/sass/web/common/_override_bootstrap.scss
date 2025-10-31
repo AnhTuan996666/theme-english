@@ -1,0 +1,201 @@
+/* BUTTON */ 
+.btn-danger {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--background-danger);
+  --bs-btn-border-color: var(--background-danger);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--background-danger-hover);
+  --bs-btn-hover-border-color: var(--background-danger-hover);
+  --bs-btn-focus-shadow-rgb: 217, 164, 6;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--background-danger-hover);
+  --bs-btn-active-border-color: var(--background-danger-hover);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--background-danger);
+  --bs-btn-disabled-border-color: var(--background-danger);
+  --bs-btn-padding-x: 20px;
+  --bs-btn-padding-y: 0.45rem;
+}
+/* END: BUTTON */ 
+
+.form-control:focus,
+.select2-container--bootstrap-5 .select2-dropdown .select2-search .select2-search__field:focus {
+  box-shadow: 0 0 0 .25rem rgba(58, 90, 152, .25);
+}
+
+.select2-container--bootstrap-5 {
+  .select2-dropdown {
+    min-width: 300px;
+    z-index: 2;
+  }
+}
+
+.input-group .select2-container--bootstrap-5 .select2-selection {
+  border: none;
+}
+
+.form-check-input:checked {
+  background-color: var(--background-danger);
+  border-color: var(--background-danger);
+}
+
+/* Font size */
+.fs-0, .h0 {
+  font-size: var(--font-size-h0);
+  line-height: var(--line-height-h0);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-0-0 {
+  font-size: calc(var(--font-size-h0) * 1.1);
+  line-height: var(--line-height-h0);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-1, .h1 {
+  font-size: var(--font-size-h1) !important;
+  line-height: var(--line-height-h1);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-2, .h2 {
+  font-size: var(--font-size-h2) !important;
+  line-height: var(--line-height-h2);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-3, .h3 {
+  font-size: var(--font-size-h3) !important;
+  line-height: var(--line-height-h3);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-4, .h4 {
+  font-size: var(--font-size-h4) !important;
+  line-height: var(--line-height-h4);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-5, .h5 {
+  font-size: var(--font-size-h5)  !important;
+  line-height: var(--line-height-h5);
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-6, .h6 {
+  font-size: var(--font-size-h6) !important;
+  line-height: var(--line-height-h6); 
+  font-weight: normal;
+  strong {
+    font-weight: bold;
+  }
+}
+
+.fs-headline { 
+  font-size: var(--font-size-headline) !important;
+  line-height: var(--line-height-headline);
+}
+
+.fs-body {
+  font-size: var(--font-size-body) !important;
+  line-height: var(--line-height-body);
+}
+
+.fs-subtitle {
+  font-size: var(--font-size-subtitle) !important;
+  line-height: var(--line-height-subtitle);
+}
+
+.fs-title-large {
+  font-size: var(--font-size-title-large) !important;
+  line-height: var(--line-height-title-large);
+}
+
+.fs-caption {
+  font-size: var(--font-size-caption) !important;
+  line-height: var(--line-height-caption);
+}
+
+.fs-note {
+  font-size: var(--font-size-note) !important;
+  line-height: var(--line-height-note);
+}
+/* END: Font size */
+
+/* Border Radius */
+.rounded-1 {
+  --bs-border-radius-sm: var(--border-radius-xs);
+}
+
+.rounded-2 {
+  --bs-border-radius: var(--border-radius-s);
+}
+
+.rounded-3 {
+  --bs-border-radius-lg: var(--border-radius-m);
+}
+
+.rounded-4 {
+  --bs-border-radius-xl: var(--border-radius-l);
+}
+
+.rounded-5 {
+  --bs-border-radius-xxl: var(--border-radius-xl);
+}
+/* END: Border Radius */
+
+/* container */
+@media (min-width: 1200px) {
+  .container, .container-lg, .container-md, .container-sm, .container-xl {
+    max-width: 1172px; // default 1140
+    --bs-gutter-x: 32px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container, .container-lg, .container-md, .container-sm, .container-xl {
+    max-width: 1320px;
+  }
+}
+
+/* END: container */
+
+
+.text-truncate-2,
+.text-truncate-3,
+.text-truncate-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+} 
+
+.text-truncate-3 {
+  -webkit-line-clamp: 3;
+}
+
+.text-truncate-4 {
+  -webkit-line-clamp: 4;
+}

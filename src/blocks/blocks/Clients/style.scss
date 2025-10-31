@@ -1,0 +1,92 @@
+@import "../../../sass/web/common/_mixin";
+/* .block-clients */
+.block-clients {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 73px;
+
+  .ttl {
+    text-align: center;
+    color: #000;
+    margin-bottom: 50px;
+  }
+
+  @keyframes scroll {
+    to {
+      transform: translate(calc(-25% - 0.5rem));
+    }
+  }
+
+  .scroller-x {
+    &[data-direction="right"] {
+      --_animation-direction: reverse;
+    }
+    &[data-direction="left"] {
+      --_animation-direction: forwards;
+    }
+    &[data-speed="fast"] {
+      --_animation-duration: 30s;
+    }
+    &[data-speed="slow"] {
+      --_animation-duration: 120s;
+    }
+    &__list {
+      flex-wrap: nowrap;
+      animation: scroll var(--_animation-duration, 60s) var(--_animation-direction, forwards) linear infinite;
+      @include responsive(md, min) {
+        &:hover {
+          animation-play-state: paused;
+        }
+      }
+    }
+  }
+
+  .slider {
+    position: relative;
+    display: flex;
+    margin-bottom: 20px;
+    &:last-child {
+      margin-bottom: 0;
+    }
+    &-track {
+      position: relative;
+      display: flex;
+      flex-direction: row;
+      .slide {
+        position: relative;
+        height: 56px;
+        width: 150px;
+        border-radius: 50px;
+        border: 1px solid  #a6b9dd;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 24px;
+        padding: 2px;
+        img {
+          object-fit: contain;
+          max-height: 40px;
+        }
+      }
+    }
+  }
+}
+
+
+@include responsive(md, max) {
+  .ttl {
+    margin-bottom: 24px;
+  }
+}
+
+@include responsive(3830, min) {
+  .block-clients {
+    .container-fluid {
+      max-width: 1320px;
+      --bs-gutter-x: 32px;
+      overflow: hidden;
+    }
+  }
+}
+
+/* END: .block-clients */

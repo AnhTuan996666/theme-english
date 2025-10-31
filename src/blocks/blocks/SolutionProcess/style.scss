@@ -1,0 +1,155 @@
+/* .block-solution-process */
+@import "../../../sass/web/common/mixin";
+
+$process-item-padding: rem(30px);
+
+.block-solution-process {
+  background: linear-gradient(58.21deg, #F0F2F4 -0.21%, #EAF0FA 12.26%, #AFBEE6 30.12%, #A2B0E7 44.45%, #C9BFFA 64.35%, #F4F4F5 107.86%),
+    linear-gradient(179.61deg, rgba(255, 255, 255, 0.6) -1.65%, rgba(212, 220, 241, 0) 125.33%);
+  backdrop-filter: blur(26px);
+  position: relative;
+  padding: 50px 0 70px;
+
+  @include responsive(lg) {
+    padding: 70px 0 80px;
+  }
+
+  .solution-process__video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.7;
+      filter: brightness(0.8) contrast(1.2);
+      mix-blend-mode: lighten;
+      opacity: .2;
+    }
+  }
+
+  .block-title {
+    position: relative;
+    z-index: 1;
+    margin-bottom: rem(40px);
+    text-align: center;
+    font-size: var(--font-size-h0);
+    background: var(--color-text-gradient);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient_text_animation 3s infinite alternate;
+    -webkit-animation: gradient_text_animation 3s infinite alternate;
+  }
+
+  .solution-process__content {
+    .process-grid {
+      display: flex;
+      
+      .process-item {
+        position: relative;
+        max-width: rem(400px);
+        margin: 10px 10px;
+        z-index: 10;
+
+        &::before {
+          content: '';
+          position: absolute;
+          z-index: 1;
+          width: 140px;
+          height: 120px;
+          top: 0;
+          left: 0;
+          background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+          border-radius: rem(12px);
+        }
+        &:nth-child(4n+1) {
+          padding: 0 $process-item-padding $process-item-padding 0;
+          &::before {
+            top: unset;
+            right: 0;
+            bottom: 0;
+            left: unset;
+            background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+          }
+        }
+        &:nth-child(4n+2) {
+          padding: 0 0 $process-item-padding $process-item-padding;
+          &::before {
+            background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+            top: unset;
+            right: unset;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(82.27deg, #3A5A98 3.46%, #5175BD 129.25%);
+          }
+        }
+        &:nth-child(4n+3) {
+          padding: $process-item-padding $process-item-padding 0 0;
+          &::before {
+            background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+            top: 0;
+            right: 0;
+            bottom: unset;
+            left: unset;
+            background: linear-gradient(82.27deg, #3A5A98 3.46%, #5175BD 129.25%);
+          }
+        }
+        &:nth-child(4n) {
+          padding: $process-item-padding 0 0 $process-item-padding;
+          &::before {
+            background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+            top: 0;
+            bottom: unset;
+            left: 0;
+            right: unset;
+            background: linear-gradient(90deg, #3A5A98 0%, #CA2033 100%);
+          }
+        }
+
+        .process-card {
+          background: rgba(255, 255, 255, 0.6);
+          border-radius: rem(12px);
+          padding: 24px;
+          height: 100%;
+          transition: transform 0.3s ease;
+          position: relative;
+          z-index: 2;
+          backdrop-filter: blur(10px);
+
+          .step {
+            font-size: var(--font-size-h0);
+            line-height: var(--line-height-h0);
+            background: var(--color-text-greyscale-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+            * {
+              font-size: inherit;
+              line-height: inherit;
+            }
+          }
+
+          .title {
+            font-size: var(--font-size-headline);
+            line-height: var(--line-height-headline);
+            color: var(--color-text-title);
+            margin-bottom: 12px;
+          }
+
+          .description {
+            font-size: var(--font-size-body);
+            color: var(--color-text-body);
+            line-height: 1.5;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* .block-solution-process */

@@ -1,0 +1,1073 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Surya\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-11 11:14+0000\n"
+"PO-Revision-Date: 2024-08-30 06:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.5.5\n"
+"X-Domain: vietis"
+
+#: includes/services/booking.php:143
+msgid "[SURYA] Successful Booking Notification."
+msgstr "[SURYA] Thông báo đặt lịch học thành công."
+
+#: includes/post-types/booking.php:36 includes/post-types/contact.php:27
+#: includes/post-types/testimonial.php:28 includes/post-types/workshops.php:33
+msgid "Add New"
+msgstr ""
+
+#: includes/post-types/booking.php:35 includes/post-types/booking.php:91
+#: includes/post-types/contact.php:26 includes/post-types/testimonial.php:27
+#: includes/post-types/testimonial.php:83 includes/post-types/workshops.php:32
+#: includes/post-types/workshops.php:87 includes/post-types/workshops.php:127
+msgid "Add New Item"
+msgstr ""
+
+#: includes/post-types/booking.php:96 includes/post-types/testimonial.php:88
+#: includes/post-types/workshops.php:92 includes/post-types/workshops.php:132
+msgid "Add or remove items"
+msgstr ""
+
+#: templates/template-booking.php:154 includes/post-types/booking.php:218
+#: includes/post-types/booking.php:219
+msgid "Additional information"
+msgstr "Thông tin bổ sung"
+
+#: templates/template-booking.php:227
+msgid "Additional information:"
+msgstr ""
+"Thông tin bổ sung:\n"
+
+#: includes/services/booking.php:185
+#, php-format
+msgid "Additional information: <b>%s</b> "
+msgstr "Thông tin bổ sung: <b>%s</b> "
+
+#: includes/theme_option.php:168
+msgid "Address"
+msgstr "Địa chỉ"
+
+#: includes/post-types/booking.php:272 includes/post-types/booking.php:273
+msgid "Administrator note"
+msgstr ""
+
+#: includes/post-types/booking.php:580
+msgid "All courses"
+msgstr ""
+
+#: includes/post-types/booking.php:539
+msgid "All hours"
+msgstr ""
+
+#: includes/post-types/booking.php:34 includes/post-types/booking.php:87
+#: includes/post-types/contact.php:25 includes/post-types/testimonial.php:26
+#: includes/post-types/testimonial.php:79 includes/post-types/workshops.php:31
+#: includes/post-types/workshops.php:83 includes/post-types/workshops.php:123
+msgid "All Items"
+msgstr ""
+
+#: includes/post-types/booking.php:422
+msgid "All studying dates"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:265
+msgid "Are you sure you want to remove this setting?"
+msgstr ""
+
+#: templates/template-booking.php:244 templates/template-booking.php:300
+msgid "Back"
+msgstr "Quay lại"
+
+#: 404.php:18
+msgid "Back to Home"
+msgstr "Quay lại Trang chủ"
+
+#: src/block.json:1 assets/build/block.json:1
+msgctxt "block description"
+msgid "Example block scaffolded with Create Block tool."
+msgstr ""
+
+#: src/block.json:1 assets/build/block.json:1
+msgctxt "block title"
+msgid "transino"
+msgstr ""
+
+#: includes/post-types/booking.php:330
+msgid "Booked date"
+msgstr ""
+
+#: includes/post-types/booking.php:29 includes/post-types/booking.php:30
+#: includes/post-types/booking.php:57 includes/post-types/booking.php:58
+#: includes/post-types/booking.php:131
+msgid "Booking"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:32
+msgid "Booking calendar"
+msgstr ""
+
+#: templates/template-booking.php:251
+msgid "Booking Payment"
+msgstr "Thanh toán đặt lịch học"
+
+#. Description of the theme
+msgid "Build a website to introduce meditation"
+msgstr ""
+
+#. Parent menu
+#. Page title
+#: includes/hooks/booking-calendar.php:18
+#: includes/hooks/booking-calendar.php:19
+msgid "Calendar"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:111
+msgid "Calender setting"
+msgstr ""
+
+#: footer.php:35
+msgid "Call me"
+msgstr "Gọi ngay"
+
+#: templates/template-booking.php:163 includes/hooks/booking-calendar.php:271
+msgid "Cancel"
+msgstr "Hủy"
+
+#: includes/post-types/workshops.php:82
+msgid "Categories"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:35
+msgid "Changes updated"
+msgstr ""
+
+#: includes/post-types/booking.php:97 includes/post-types/testimonial.php:89
+#: includes/post-types/workshops.php:93 includes/post-types/workshops.php:133
+msgid "Choose from the most used"
+msgstr ""
+
+#: includes/shortcodes/block-testimonial-slider.php:76
+#: includes/shortcodes/block-testimonials.php:59
+msgid "Client"
+msgstr "Khách hàng"
+
+#: templates/template-booking.php:164
+msgid "Confirm"
+msgstr "Xác nhận"
+
+#: includes/theme_option.php:242 includes/post-types/contact.php:20
+#: includes/post-types/contact.php:21 includes/post-types/contact.php:48
+#: includes/post-types/contact.php:49 includes/post-types/contact.php:84
+msgid "Contact"
+msgstr "Liên hệ"
+
+#: includes/post-types/testimonial.php:145
+#: includes/post-types/testimonial.php:146
+#: includes/post-types/testimonial.php:176
+msgid "Content"
+msgstr "Nội dung"
+
+#: footer.php:74
+msgid "Copyright"
+msgstr "Bản quyền"
+
+#: templates/template-booking.php:285
+msgid "Countdown minutes:"
+msgstr "Số phút đếm ngược:"
+
+#: templates/template-booking.php:124 includes/post-types/booking.php:325
+msgid "Course"
+msgstr "Khóa học"
+
+#: includes/hooks/booking-calendar.php:226
+msgid "Course selection"
+msgstr ""
+
+#: templates/template-booking.php:197 templates/template-booking.php:273
+msgid "Course:"
+msgstr "Khóa học:"
+
+#: includes/services/booking.php:176
+#, php-format
+msgid "Course: <b>%s</b> "
+msgstr "Khóa học: <b>%s</b> "
+
+#: includes/hooks/booking-calendar.php:233 includes/post-types/booking.php:86
+#: includes/post-types/booking.php:224
+#: includes/shortcodes/block-about-surya.php:38
+msgid "Courses"
+msgstr "Khóa học"
+
+#: includes/post-types/testimonial.php:177
+#: includes/shortcodes/block-testimonial-form.php:56
+msgid "Cover"
+msgstr "Ảnh đại diện"
+
+#: includes/hooks/booking-calendar.php:191
+msgid "Custom Timetable"
+msgstr ""
+
+#: includes/shortcodes/block-contact-form.php:43
+#: includes/shortcodes/block-testimonial-form.php:60
+msgid "Data Privacy"
+msgstr "Quyền riêng tư dữ liệu"
+
+#: templates/template-booking.php:118 includes/hooks/booking-calendar.php:179
+msgid "Date"
+msgstr "Ngày"
+
+#: includes/hooks/booking-calendar.php:172
+msgid "Date configuration for booking"
+msgstr ""
+
+#: templates/template-booking.php:191
+msgid "Date:"
+msgstr "Ngày:"
+
+#: includes/services/booking.php:174
+#, php-format
+msgid "Date: <b>%s</b> "
+msgstr "Ngày: <b>%s</b> "
+
+#: includes/hooks/booking-calendar.php:63
+msgid "Default timetable"
+msgstr ""
+
+#: templates/template-booking.php:170
+#| msgid "Details Booking Confirmation"
+msgid "Detailed Booking Confirmation"
+msgstr "Xác nhận thông tin đặt lịch học"
+
+#: templates/template-booking.php:98
+msgid "Details Booking"
+msgstr "Chi tiết đặt lịch học"
+
+#: includes/helpers/data.php:30
+msgid "Direct"
+msgstr ""
+
+#: includes/helpers/data.php:100
+msgid "Disable"
+msgstr ""
+
+#: includes/post-types/testimonial.php:78
+msgid "Display page"
+msgstr ""
+
+#: includes/post-types/booking.php:38 includes/post-types/booking.php:92
+#: includes/post-types/contact.php:29 includes/post-types/testimonial.php:30
+#: includes/post-types/testimonial.php:84 includes/post-types/workshops.php:35
+#: includes/post-types/workshops.php:88 includes/post-types/workshops.php:128
+msgid "Edit Item"
+msgstr ""
+
+#: includes/theme_option.php:162 templates/template-booking.php:146
+#: includes/post-types/booking.php:212 includes/post-types/booking.php:213
+#: includes/post-types/contact.php:100 includes/post-types/contact.php:101
+#: includes/post-types/contact.php:146 includes/post-types/testimonial.php:138
+#: includes/post-types/testimonial.php:139
+#: includes/post-types/testimonial.php:175
+msgid "Email"
+msgstr ""
+
+#: includes/shortcodes/block-contact-form.php:31
+#: includes/shortcodes/block-testimonial-form.php:48
+msgid "Email Address"
+msgstr "Địa chỉ email"
+
+#: footer.php:50
+msgid "Email me"
+msgstr "Gửi email"
+
+#: templates/template-booking.php:221
+msgid "Email:"
+msgstr "Email:"
+
+#: includes/services/booking.php:172
+#, php-format
+msgid "Email: <b>%s</b> "
+msgstr "Email: <b>%s</b> "
+
+#: includes/theme_option.php:241
+msgid "Embedded Javascript"
+msgstr ""
+
+#: includes/helpers/data.php:101
+msgid "Enable"
+msgstr ""
+
+#: 404.php:13
+msgid "ERROR PAGE"
+msgstr ""
+
+#: includes/api/testimonial.php:34
+msgid "Error upload file, please try again"
+msgstr "Lỗi tải file, vui lòng thử lại"
+
+#: includes/shortcodes/block-about-surya.php:44
+msgid "Events"
+msgstr "Sự kiện"
+
+#: includes/post-types/booking.php:45 includes/post-types/contact.php:36
+#: includes/post-types/testimonial.php:37 includes/post-types/workshops.php:42
+msgid "Featured Image"
+msgstr ""
+
+#: includes/post-types/booking.php:53 includes/post-types/contact.php:44
+#: includes/post-types/testimonial.php:45 includes/post-types/workshops.php:50
+msgid "Filter items list"
+msgstr ""
+
+#: includes/theme_option.php:112
+msgid "Footer description EN"
+msgstr ""
+
+#: includes/theme_option.php:118
+msgid "Footer description VI"
+msgstr ""
+
+#: includes/theme_option.php:130
+msgid "Footer email"
+msgstr ""
+
+#: includes/theme_option.php:136
+msgid "Footer Facebook url"
+msgstr ""
+
+#: includes/register.php:7
+msgid "Footer Help"
+msgstr ""
+
+#: includes/theme_option.php:124
+msgid "Footer hotline"
+msgstr ""
+
+#: includes/register.php:6
+msgid "Footer Menu"
+msgstr ""
+
+#: includes/theme_option.php:142
+msgid "Footer Youtube url"
+msgstr ""
+
+#: includes/theme_option.php:240 includes/post-types/workshops.php:158
+msgid "General"
+msgstr ""
+
+#: footer.php:28
+msgid "Get In Touch"
+msgstr "Liên hệ"
+
+#: includes/theme_option.php:174
+msgid "Google map configuration"
+msgstr ""
+
+#: includes/helpers/data.php:109
+msgid "Group"
+msgstr ""
+
+#: includes/shortcodes/block-about-surya.php:32
+msgid "Happy Clients"
+msgstr "Khách hàng"
+
+#: includes/theme_option.php:106
+msgid "Header Menu Image"
+msgstr ""
+
+#: header.php:49
+msgid "HEAL NOW"
+msgstr "ĐĂNG KÝ NGAY"
+
+#: includes/services/booking.php:232
+#, php-format
+msgid ""
+"Hello %s, thank you for booking the course at Surya. We would like to "
+"provide the following information about your booking."
+msgstr ""
+"Xin chào %s, cảm ơn bạn đã đặt khóa học tại Surya. Surya gửi lại thông tin "
+"đặt lịch của bạn."
+
+#: includes/helpers/common.php:87
+msgid "Home"
+msgstr "Trang chủ"
+
+#: includes/theme_option.php:156
+msgid "Hotline"
+msgstr ""
+
+#: includes/post-types/booking.php:244 includes/post-types/booking.php:327
+msgid "Hour"
+msgstr "Thời gian học"
+
+#: templates/template-booking.php:203
+msgid "Hour:"
+msgstr "Thời gian học:"
+
+#: includes/services/booking.php:178
+#, php-format
+msgid "Hour: <b>%s</b> "
+msgstr "Thời gian học: <b>%s</b>"
+
+#. Author URI of the theme
+msgid "https://vietis.com.vn"
+msgstr ""
+
+#: includes/hooks/page.php:12 includes/hooks/post.php:13
+#: includes/termmeta/add-field-image.php:27
+#: includes/termmeta/add-field-image.php:44
+msgid "Image"
+msgstr "Hình ảnh"
+
+#: includes/helpers/data.php:108
+msgid "Individual"
+msgstr ""
+
+#: includes/theme_option.php:189
+msgid "Insert code at the beginning of <head> tag"
+msgstr ""
+
+#: includes/theme_option.php:199
+msgid "Insert code at the beginning of body tag"
+msgstr ""
+
+#: includes/theme_option.php:187
+msgid "Insert code at the beginning of head tag"
+msgstr ""
+
+#: includes/theme_option.php:201 includes/theme_option.php:207
+msgid "Insert code at the end of <body> tag"
+msgstr ""
+
+#: includes/theme_option.php:195
+msgid "Insert code at the end of <head> tag"
+msgstr ""
+
+#: includes/theme_option.php:205
+msgid "Insert code at the end of body tag"
+msgstr ""
+
+#: includes/theme_option.php:193
+msgid "Insert code at the end of head tag"
+msgstr ""
+
+#: includes/post-types/booking.php:49 includes/post-types/contact.php:40
+#: includes/post-types/testimonial.php:41 includes/post-types/workshops.php:46
+msgid "Insert into item"
+msgstr ""
+
+#: includes/api.php:58
+msgid "Internal Server Error"
+msgstr ""
+
+#: includes/api/booking.php:241
+#| msgid "Invalid hour option, please try again"
+msgid "Invalid course option, please try again"
+msgstr "Lựa chọn khóa học không hợp lệ, vui lòng thử lại"
+
+#: includes/api/testimonial.php:46
+msgid ""
+"Invalid image format, please upload image with extension of JPEG, JPG, PNG "
+"or GIF"
+msgstr ""
+"Định dạng ảnh không hợp lệ, vui lòng tải lên ảnh có phần mở rộng là JPEG, "
+"JPG, PNG hoặc GIF"
+
+#: 404.php:16
+msgid ""
+"It appears that the page you're looking for doesn't exist.</br>You may have "
+"mistyped the address, or the page may have been removed."
+msgstr ""
+
+#: includes/post-types/booking.php:31 includes/post-types/contact.php:22
+#: includes/post-types/testimonial.php:23 includes/post-types/workshops.php:28
+msgid "Item Archives"
+msgstr ""
+
+#: includes/post-types/booking.php:32 includes/post-types/contact.php:23
+#: includes/post-types/testimonial.php:24 includes/post-types/workshops.php:29
+msgid "Item Attributes"
+msgstr ""
+
+#: includes/post-types/booking.php:51 includes/post-types/booking.php:102
+#: includes/post-types/contact.php:42 includes/post-types/testimonial.php:43
+#: includes/post-types/testimonial.php:94 includes/post-types/workshops.php:48
+#: includes/post-types/workshops.php:98 includes/post-types/workshops.php:138
+msgid "Items list"
+msgstr ""
+
+#: includes/post-types/booking.php:52 includes/post-types/booking.php:103
+#: includes/post-types/contact.php:43 includes/post-types/testimonial.php:44
+#: includes/post-types/testimonial.php:95 includes/post-types/workshops.php:49
+#: includes/post-types/workshops.php:99 includes/post-types/workshops.php:139
+msgid "Items list navigation"
+msgstr ""
+
+#: footer.php:63
+msgid "Link"
+msgstr "Liên kết"
+
+#: includes/assets.php:33
+msgid "Loading..."
+msgstr "Đang xử lý..."
+
+#: includes/post-types/workshops.php:174 includes/post-types/workshops.php:175
+#: includes/post-types/workshops.php:200
+msgid "Location"
+msgstr ""
+
+#: includes/customize.php:28
+msgid "Logo Footer"
+msgstr ""
+
+#: includes/customize.php:14
+msgid "Logo Header"
+msgstr ""
+
+#: includes/theme_option.php:100
+msgid "Mail configuration"
+msgstr ""
+
+#: includes/register.php:5 includes/hooks/common.php:80
+msgid "Main Menu"
+msgstr ""
+
+#: includes/post-types/contact.php:114 includes/post-types/contact.php:115
+#: includes/post-types/contact.php:148
+#: includes/shortcodes/block-contact-form.php:39
+msgid "Message"
+msgstr "Nội dung"
+
+#: templates/template-booking.php:132 includes/post-types/booking.php:123
+#: includes/post-types/booking.php:323 includes/post-types/contact.php:76
+#: includes/post-types/contact.php:145 includes/post-types/testimonial.php:115
+#: includes/post-types/testimonial.php:174
+#: includes/shortcodes/block-contact-form.php:27
+#: includes/shortcodes/block-testimonial-form.php:44
+msgid "Name"
+msgstr "Họ tên"
+
+#: templates/template-booking.php:209
+msgid "Name:"
+msgstr "Họ tên:"
+
+#: includes/services/booking.php:168
+#, php-format
+msgid "Name: <b>%s</b> "
+msgstr "Họ tên: <b>%s</b>"
+
+#: includes/post-types/booking.php:37 includes/post-types/contact.php:28
+#: includes/post-types/testimonial.php:29 includes/post-types/workshops.php:34
+msgid "New Item"
+msgstr ""
+
+#: includes/post-types/booking.php:90 includes/post-types/testimonial.php:82
+#: includes/post-types/workshops.php:86 includes/post-types/workshops.php:126
+msgid "New Item Name"
+msgstr ""
+
+#: includes/post-types/booking.php:412
+msgid "Next month"
+msgstr ""
+
+#: includes/post-types/booking.php:408
+msgid "Next week"
+msgstr ""
+
+#: includes/helpers/common.php:11
+msgid "No data displayed"
+msgstr "Không có dữ liệu hiển thị"
+
+#: includes/post-types/booking.php:101 includes/post-types/testimonial.php:93
+#: includes/post-types/workshops.php:97 includes/post-types/workshops.php:137
+msgid "No items"
+msgstr ""
+
+#: includes/post-types/booking.php:100 includes/post-types/testimonial.php:92
+#: includes/post-types/workshops.php:96 includes/post-types/workshops.php:136
+msgid "Not Found"
+msgstr ""
+
+#: includes/post-types/booking.php:43 includes/post-types/contact.php:34
+#: includes/post-types/testimonial.php:35 includes/post-types/workshops.php:40
+msgid "Not found"
+msgstr ""
+
+#: includes/post-types/booking.php:44 includes/post-types/contact.php:35
+#: includes/post-types/testimonial.php:36 includes/post-types/workshops.php:41
+msgid "Not found in Trash"
+msgstr ""
+
+#: templates/template-booking.php:313
+msgid "Notification Booking"
+msgstr "Thông báo đặt lịch học"
+
+#: templates/template-booking.php:323
+msgid "OK"
+msgstr ""
+
+#: 404.php:15
+msgid "Oops, page not found!"
+msgstr ""
+
+#: templates/elements/block-related.php:21
+msgid "Other Blogs"
+msgstr "Xem thêm các blog khác"
+
+#: templates/elements/block-related-workshops.php:29
+msgid "Other Reiki Workshops"
+msgstr "Xem thêm các workshop Reiki khác"
+
+#: taxonomy.php:29 templates/template-workshops.php:34
+msgid "Our Workshops"
+msgstr "Workshop của chúng tôi"
+
+#: includes/theme_option.php:243
+msgid "Pages"
+msgstr ""
+
+#: includes/helpers/data.php:23
+msgid "Paid"
+msgstr ""
+
+#: includes/post-types/booking.php:88 includes/post-types/testimonial.php:80
+#: includes/post-types/workshops.php:84 includes/post-types/workshops.php:124
+msgid "Parent Item"
+msgstr ""
+
+#: includes/post-types/booking.php:33 includes/post-types/booking.php:89
+#: includes/post-types/contact.php:24 includes/post-types/testimonial.php:25
+#: includes/post-types/testimonial.php:81 includes/post-types/workshops.php:30
+#: includes/post-types/workshops.php:85 includes/post-types/workshops.php:125
+msgid "Parent Item:"
+msgstr ""
+
+#: templates/template-booking.php:245
+msgid "Pay"
+msgstr "Thanh toán"
+
+#: includes/post-types/booking.php:261 includes/post-types/booking.php:328
+msgid "Payment method"
+msgstr ""
+
+#: includes/helpers/data.php:31
+msgid "Paypal"
+msgstr ""
+
+#: includes/theme_option.php:148
+msgid "Paypal Client Id"
+msgstr ""
+
+#: templates/template-booking.php:140 includes/post-types/booking.php:206
+#: includes/post-types/booking.php:207 includes/post-types/contact.php:107
+#: includes/post-types/contact.php:108 includes/post-types/contact.php:147
+#: includes/shortcodes/block-contact-form.php:35
+msgid "Phone number"
+msgstr "Số điện thoại"
+
+#: templates/template-booking.php:215
+msgid "Phone number:"
+msgstr "Số điện thoại:"
+
+#: includes/services/booking.php:170
+#, php-format
+msgid "Phone number: <b>%s</b> "
+msgstr "Số điện thoại: <b>%s</b> "
+
+#: includes/api.php:76
+msgid "Please enter value"
+msgstr "Vui lòng điền giá trị"
+
+#: templates/template-booking.php:32
+msgid "Please Schedule An Appointment To Join Our Courses"
+msgstr "Vui lòng đặt lịch hẹn để tham gia các khóa học của chúng tôi"
+
+#: includes/api/booking.php:258
+msgid "Please select the hour option one hour from the current time"
+msgstr "Vui lòng chọn tùy chọn giờ một giờ kể từ thời điểm hiện tại"
+
+#: includes/post-types/booking.php:98 includes/post-types/testimonial.php:90
+#: includes/post-types/workshops.php:94 includes/post-types/workshops.php:134
+msgid "Popular Items"
+msgstr ""
+
+#: includes/helpers/post.php:83
+msgid "Post Tags:"
+msgstr ""
+
+#: includes/post-types/booking.php:27
+msgctxt "Post Type General Name"
+msgid "Booking"
+msgstr ""
+
+#: includes/post-types/contact.php:18
+msgctxt "Post Type General Name"
+msgid "Contact"
+msgstr ""
+
+#: includes/post-types/testimonial.php:19
+msgctxt "Post Type General Name"
+msgid "Testimonials"
+msgstr ""
+
+#: includes/post-types/workshops.php:24
+msgctxt "Post Type General Name"
+msgid "Workshops"
+msgstr ""
+
+#: includes/post-types/booking.php:28
+msgctxt "Post Type Singular Name"
+msgid "Booking"
+msgstr ""
+
+#: includes/post-types/contact.php:19
+msgctxt "Post Type Singular Name"
+msgid "Contact"
+msgstr ""
+
+#: includes/post-types/testimonial.php:20
+msgctxt "Post Type Singular Name"
+msgid "Testimonials"
+msgstr ""
+
+#: includes/post-types/workshops.php:25
+msgctxt "Post Type Singular Name"
+msgid "Workshops"
+msgstr ""
+
+#: includes/post-types/booking.php:238 includes/post-types/booking.php:326
+msgid "Price"
+msgstr "Học phí"
+
+#: includes/termmeta/add-field-taxonomy-tag_booking.php:33
+#: includes/termmeta/add-field-taxonomy-tag_booking.php:67
+msgid "Price ($)"
+msgstr ""
+
+#: templates/template-booking.php:279
+msgid "Price:"
+msgstr "Học phí:"
+
+#: includes/services/booking.php:180
+#, php-format
+msgid "Price: <b>%s$</b> "
+msgstr "Giá: <b>%s$</b> "
+
+#: footer.php:77
+msgid "Privacy Policy"
+msgstr "Chính sách bảo mật"
+
+#: includes/post-types/booking.php:47 includes/post-types/contact.php:38
+#: includes/post-types/testimonial.php:39 includes/post-types/workshops.php:44
+msgid "Remove featured image"
+msgstr ""
+
+#: includes/hooks/common.php:57
+msgid "Sample Widget Area"
+msgstr ""
+
+#: templates/elements/search-form.php:5
+msgid "Search"
+msgstr ""
+
+#: includes/post-types/booking.php:42 includes/post-types/contact.php:33
+#: includes/post-types/testimonial.php:34 includes/post-types/workshops.php:39
+msgid "Search Item"
+msgstr ""
+
+#: includes/post-types/booking.php:99 includes/post-types/testimonial.php:91
+#: includes/post-types/workshops.php:95 includes/post-types/workshops.php:135
+msgid "Search Items"
+msgstr ""
+
+#: search.php:8
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: includes/theme_option.php:314
+msgid "Select a page"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:199
+msgid "Select course"
+msgstr ""
+
+#: includes/helpers/form.php:56 includes/hooks/booking-calendar.php:235
+msgid "Select option"
+msgstr "Lựa chọn"
+
+#: includes/post-types/booking.php:95 includes/post-types/testimonial.php:87
+#: includes/post-types/workshops.php:91 includes/post-types/workshops.php:131
+msgid "Separate items with commas"
+msgstr ""
+
+#: includes/post-types/booking.php:46 includes/post-types/contact.php:37
+#: includes/post-types/testimonial.php:38 includes/post-types/workshops.php:43
+msgid "Set featured image"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:185
+msgid "Setting"
+msgstr ""
+
+#: includes/register.php:8
+msgid "Social Menu"
+msgstr ""
+
+#: search.php:23
+msgid "Sorry, nothing matched your search. Please try again."
+msgstr ""
+
+#: includes/post-types/booking.php:250 includes/post-types/booking.php:329
+msgid "Status"
+msgstr ""
+
+#: includes/services/booking.php:182
+msgid "Status: <b>Paid</b> "
+msgstr "Trạng thái: <b>Đã thanh toán</b> "
+
+#: includes/post-types/booking.php:198 includes/post-types/booking.php:324
+msgid "Studying date"
+msgstr ""
+
+#. Name of the theme
+msgid "Surya"
+msgstr ""
+
+#: footer.php:75
+msgid "Surya School of Reiki"
+msgstr "Trường học của Reiki Surya"
+
+#: includes/post-types/workshops.php:122
+msgid "Tag"
+msgstr ""
+
+#: includes/post-types/workshops.php:80
+msgctxt "Taxonomy General Name"
+msgid "Categories"
+msgstr ""
+
+#: includes/post-types/booking.php:84
+msgctxt "Taxonomy General Name"
+msgid "Courses"
+msgstr ""
+
+#: includes/post-types/testimonial.php:76
+msgctxt "Taxonomy General Name"
+msgid "Display page"
+msgstr ""
+
+#: includes/post-types/workshops.php:120
+msgctxt "Taxonomy General Name"
+msgid "Tag"
+msgstr ""
+
+#: includes/post-types/workshops.php:81
+msgctxt "Taxonomy Singular Name"
+msgid "Categories"
+msgstr ""
+
+#: includes/post-types/booking.php:85
+msgctxt "Taxonomy Singular Name"
+msgid "Courses"
+msgstr ""
+
+#: includes/post-types/testimonial.php:77
+msgctxt "Taxonomy Singular Name"
+msgid "Display page"
+msgstr ""
+
+#: includes/post-types/workshops.php:121
+msgctxt "Taxonomy Singular Name"
+msgid "Tag"
+msgstr ""
+
+#: includes/hooks/page.php:13
+msgid "Template"
+msgstr ""
+
+#. Name of the template
+#: templates/template-booking.php:1
+msgid "Template Booking"
+msgstr ""
+
+#: includes/hooks/page.php:33
+msgid "Template Default"
+msgstr ""
+
+#. Name of the template
+#: templates/template-full-width.php:1
+msgid "Template Full Width"
+msgstr ""
+
+#. Name of the template
+#: templates/template-workshops.php:1
+msgid "Template Workshops"
+msgstr ""
+
+#: includes/post-types/testimonial.php:123
+msgid "Testimonial"
+msgstr ""
+
+#: includes/post-types/testimonial.php:21
+#: includes/post-types/testimonial.php:22
+#: includes/post-types/testimonial.php:49
+#: includes/post-types/testimonial.php:50
+msgid "Testimonials"
+msgstr ""
+
+#: includes/api/testimonial.php:39
+msgid "The file size must not exceed 5MB, please try again"
+msgstr "File không được vượt quá 5MB, vui lòng thử lại"
+
+#: includes/api.php:50
+#, php-format
+msgid "The parameter %s is invalid."
+msgstr ""
+
+#: includes/api.php:46
+#, php-format
+msgid "The parameter %s is required."
+msgstr ""
+
+#. Author of the theme
+msgid "the VIETIS team"
+msgstr ""
+
+#: includes/theme_option.php:61 includes/theme_option.php:262
+msgid "Theme options"
+msgstr ""
+
+#: includes/api/booking.php:268 includes/api/booking.php:663
+msgid "This date is not available for booking. Please choose a valid date"
+msgstr "Ngày không khả dụng để đặt lịch. Vui lòng chọn ngày hợp lệ"
+
+#: includes/post-types/booking.php:404
+msgid "This month"
+msgstr ""
+
+#: includes/post-types/booking.php:400
+msgid "This week"
+msgstr ""
+
+#: includes/post-types/booking.php:416
+msgid "This year"
+msgstr ""
+
+#: includes/post-types/workshops.php:170 includes/post-types/workshops.php:171
+#: includes/post-types/workshops.php:199
+msgid "Time"
+msgstr ""
+
+#: templates/elements/search-form.php:4
+msgid "To search, type and hit enter."
+msgstr ""
+
+#: includes/post-types/booking.php:392
+msgid "Today"
+msgstr ""
+
+#: includes/post-types/booking.php:396
+msgid "Tomorrow"
+msgstr ""
+
+#: includes/termmeta/add-field-taxonomy-tag_booking.php:12
+#: includes/termmeta/add-field-taxonomy-tag_booking.php:66
+msgid "Type"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:212
+#: includes/hooks/booking-calendar.php:246
+msgid "Update"
+msgstr ""
+
+#: includes/post-types/booking.php:39 includes/post-types/booking.php:93
+#: includes/post-types/contact.php:30 includes/post-types/testimonial.php:31
+#: includes/post-types/testimonial.php:85 includes/post-types/workshops.php:36
+#: includes/post-types/workshops.php:89 includes/post-types/workshops.php:129
+msgid "Update Item"
+msgstr ""
+
+#: includes/post-types/booking.php:50 includes/post-types/contact.php:41
+#: includes/post-types/testimonial.php:42 includes/post-types/workshops.php:47
+msgid "Uploaded to this item"
+msgstr ""
+
+#: includes/post-types/booking.php:48 includes/post-types/contact.php:39
+#: includes/post-types/testimonial.php:40 includes/post-types/workshops.php:45
+msgid "Use as featured image"
+msgstr ""
+
+#: includes/termmeta/add-field-taxonomy-tag_booking.php:25
+#: includes/termmeta/add-field-taxonomy-tag_booking.php:68
+msgid "Vietnamese name"
+msgstr ""
+
+#: includes/post-types/booking.php:40 includes/post-types/booking.php:94
+#: includes/post-types/contact.php:31 includes/post-types/testimonial.php:32
+#: includes/post-types/testimonial.php:86 includes/post-types/workshops.php:37
+#: includes/post-types/workshops.php:90 includes/post-types/workshops.php:130
+msgid "View Item"
+msgstr ""
+
+#: includes/post-types/booking.php:41 includes/post-types/contact.php:32
+#: includes/post-types/testimonial.php:33 includes/post-types/workshops.php:38
+msgid "View Items"
+msgstr ""
+
+#: templates/loop/default.php:13 templates/loop/workshops.php:30
+msgid "View More"
+msgstr ""
+
+#: includes/shortcodes/block-news.php:66
+msgid "View more"
+msgstr ""
+
+#: includes/shortcodes/block-testimonial-form.php:52
+msgid "What do you think about Surya?"
+msgstr "Bạn nghĩ gì về Surya?"
+
+#: includes/theme_option.php:180
+msgid "Working hours"
+msgstr ""
+
+#: includes/post-types/workshops.php:26 includes/post-types/workshops.php:27
+#: includes/post-types/workshops.php:53 includes/post-types/workshops.php:54
+msgid "Workshops"
+msgstr ""
+
+#: footer.php:74
+msgid "Y"
+msgstr ""
+
+#: includes/hooks/booking-calendar.php:272
+msgid "Yes"
+msgstr ""
+
+#: includes/api.php:54
+msgid "You are not authorized to access this resource."
+msgstr ""
+
+#: templates/template-booking.php:319
+msgid ""
+"You have booked successfully. Please check your email to confirm the details."
+msgstr ""
+"Bạn đã đặt lịch thành công. Vui lòng kiểm tra email để xác nhận thông tin "
+"chi tiết."
+
+#: includes/api/contact.php:56
+#| msgid "Your content has been sent successfully"
+msgid "Your message has been sent successfully"
+msgstr "Nội dung của bạn đã được gửi thành công"
+
+#: includes/api/testimonial.php:95
+msgid "Your testimonial has been sent successfully"
+msgstr "Đánh giá của bạn đã được gửi thành công"

@@ -1,0 +1,196 @@
+/* block-solution-different */
+@import "../../../sass/web/common/_mixin";
+
+.block-solution-different {
+  padding: 50px 0;
+  color: #fff;
+  background: #2E2436;
+
+  @include responsive(lg) {
+    padding: 70px 0;
+  }
+
+  .solution-different {
+    &__header {
+      // text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    &__title {
+      margin-bottom: 1em;
+      text-align: left;
+      font-size: var(--font-size-h1);
+      line-height: var(--line-height-h1);
+      background: var(--color-text-gradient);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradient_text_animation 3s infinite alternate;
+      -webkit-animation: gradient_text_animation 3s infinite alternate;
+      display: inline;
+  
+      @include responsive(lg) {
+        text-align: left;
+      }
+      
+    }
+
+    &__subtitle {
+      margin-top: 1.5rem;
+      margin-bottom: 1.5rem;
+      text-align: left;
+      font-size: var(--font-size-h4);
+      line-height: var(--line-height-h4);
+    }
+
+    &__note {
+      text-align: left;
+      font-size: var(--font-size-h4);
+      margin-top: 2em;
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    &__table {
+      width: 100%;
+      overflow-x: auto;
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+
+        --border-color: rgba(58, 90, 152, 0.2);
+
+        tbody {
+          th {
+            padding: 0;
+            border: 1px solid #3A5A9833;
+            width: 1%;
+            background: #3A5A98;
+          }
+          
+          td {
+            padding: 0;
+            color: white;
+            border: 1px solid var(--border-color);
+            
+            vertical-align: baseline;
+          }
+  
+          tr {
+            &:nth-child(2n) {
+              td {
+                background: #23365C !important;
+              }
+              th {
+                background: #2ca58d;
+              }
+            }
+          }
+        }
+
+        @include responsive(md, max) {
+          thead {
+            th {
+              border: 1px solid var(--border-color);
+            }
+            tr:last-child {
+              th {
+                &:first-child {
+                  background: #23365C;
+                }
+                &:last-child {
+                  background: #2ca58d;
+                }
+              }
+            }
+          }
+          tbody {
+            tr {
+              td {
+                &:first-child {
+                  background: transparent !important;
+                }
+                &:nth-child(2) {
+                  background: #23365C !important;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      &-label {
+        color: white;
+        padding: 0 1rem;
+        font-size: var(--font-size-h4);
+        line-height: var(--line-height-h4);
+        margin-bottom: -1px;
+        margin-top: -1px;
+        min-height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @include responsive(lg) {
+          padding: 1rem 0;
+          writing-mode: sideways-lr;
+          text-orientation: mixed; 
+          min-height: rem(195px);
+          line-height: rem(40px);
+        }
+      }
+
+      &-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 20px 15px;
+
+        @include responsive(lg) {
+          padding: 35px 20px;
+        }
+
+        &-icon {
+          width: rem(35px);
+          height: rem(35px);
+          margin-bottom: 1rem;
+        }
+
+        &-title {
+          font-size: var(--font-size-body);
+          margin-bottom: 1rem;
+        }
+
+        &-content {
+          font-size: var(--font-size-body);
+          font-weight: 400;
+        }
+        
+      }
+    }
+  }
+}
+
+.sorting-helper {
+  z-index: 999999;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.components-panel__body {
+  .dashicons-menu {
+    color: #757575;
+    transition: color 0.2s ease;
+    
+    &:hover {
+      color: #007cba;
+    }
+  }
+}
+/* end block-solution-different */

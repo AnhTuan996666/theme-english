@@ -1,0 +1,252 @@
+/* block-use-case-industry */
+@import "../../../sass/web/common/_mixin";
+
+.block-case-use-industry {
+  padding: 50px 0;
+
+  @include responsive(lg) {
+    padding: 70px 0;
+  }
+
+  .industry-label {
+    display: inline-block;
+    padding: 6px 10px;
+    background: var(--color-surface-default);
+    font-size: var(--font-size-headline);
+    line-height: var(--line-height-headline);
+    border-radius: 20px;
+    color: white;
+  }
+
+  .block-title {
+    margin-bottom: 0.5em;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    font-size: var(--font-size-h0);
+    
+    @include responsive(lg) {
+      text-align: left;
+      margin-bottom: 48px;
+      margin-top: 48px;
+    }
+   
+    strong {
+      background: var(--color-text-gradient);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradient_text_animation 3s infinite alternate;
+      -webkit-animation: gradient_text_animation 3s infinite alternate;
+      display: inline;
+    }
+  }
+
+  .case-use-tabs {
+    .nav-tabs {
+      border: none;
+      gap: 10px;
+      flex-direction: row;
+      margin-bottom: 1rem;
+      margin-top: 0;
+      @include responsive(lg) {
+        gap: 24px;
+        flex-direction: column;
+        margin-bottom: 0;
+        height: 100%;
+      }
+
+      .nav-item {
+        flex: 1;
+        .nav-link {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 1rem;
+          padding: 20px 20px;
+          border-radius: var(--border-radius-l);
+          font-size: var(--font-size-h6);
+          line-height: var(--line-height-h6);
+          color: var(--color-text-title);
+          background: var(--background-subtle);
+          border: none;
+          transition: all 0.3s ease;
+          box-shadow: -1px 16px 24px -12px #0000004D;
+          @include responsive(lg) {
+            justify-content: flex-start;
+            width: 100%;
+            padding: 20px 32px;
+          }
+
+          &-text {
+            display: none;
+            @include responsive(lg) {
+              display: block;
+              text-align: left;
+            }
+          }
+
+          img {
+            width: 40px;
+            height: 40px;
+            @include responsive(md) {
+              width: 48px;
+              height: 48px;
+            }
+            @include responsive(lg) {
+              width: 64px;
+              height: 64px;
+            }
+          }
+
+          &.active {
+            color: white;
+            background: var(--color-text-gradient);
+            
+            img {
+              filter: brightness(0) invert(1);
+            }
+          }
+
+          &:hover:not(.active) {
+            background: #EEF1F8;
+          }
+        }
+      }
+    }
+
+    .tab-content {
+      // background: var(--background-default);
+      background: #EFF4F8;
+      border-radius: var(--border-radius-l);
+      border: 2px solid #3A5A98;
+      overflow: hidden;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+
+      @include responsive(md) {
+        padding: 20px;
+      }
+
+      @include responsive(lg) {
+        padding: 32px;
+        border-width: 3px;
+      }
+
+      .tab-pane {
+        width: 100%;
+      }
+
+      .table-title {
+        font-size: var(--font-size-h3);
+        line-height: var(--line-height-h3);
+        margin-bottom: 1em;
+        text-align: center;
+        @include responsive(lg) {
+          margin-bottom: 48px;
+        }
+      }
+
+      .table-responsive {
+        width: 100%;
+        overflow-x: auto;
+        @include responsive(lg) {
+          width: 100%;
+        }
+      }
+
+      .table {
+        margin: 0;
+
+        thead {
+          tr {
+            th {
+              background: var(--color-border-button);
+              color: white;
+              font-weight: 700;
+              font-size: var(--font-size-headline);
+              padding: 16px;
+              border: none;
+              white-space: nowrap;
+              border-right: 1px solid white;
+              text-align: left;
+            }
+          }
+        }
+        tbody {
+          td {
+            vertical-align: middle;
+            border-color: transparent;
+            color: rgba(0, 0, 0, 0.8);
+  
+            &:first-child {
+              font-weight: 500;
+            }
+  
+            .check-icon {
+              color: #00A389;
+              margin-right: 0.5rem;
+              display: inline-flex;
+            }
+  
+            .benefit-content {
+              display: flex;
+              align-items: center;
+              gap: 0.5rem;
+              flex-direction: column;
+              align-items: flex-start;
+              position: relative;
+              padding-left: 40px;
+              min-height: 40px;
+
+              .check-icon {
+                position: absolute;
+                left: 0;
+                top: 50%;
+                transform: translateY(-50%);
+              }
+              @include responsive(lg) {
+                flex-direction: row;
+                align-items: center;
+              }
+            }
+          }
+
+          tr {
+            td {
+              background-color: transparent;
+              padding: 16px;
+              &:nth-child(3) {
+                color: var(--color-text-title);
+                font-size: var(--font-size-body);
+              }
+            }
+
+            &:not(:last-child) {
+              td {
+                border-bottom: 1px solid var(--color-border-default);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @include responsive(lg, max) {
+    .nav-tabs {
+      flex-direction: column;
+      margin-bottom: 20;  
+      
+      .nav-item .nav-link {
+        width: 100%;
+      }
+    }
+  }
+}
+/* END block-use-case-industry */

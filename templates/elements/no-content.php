@@ -1,0 +1,1 @@
+<?php echo CommonHelper::no_data($args);
